@@ -1,0 +1,4436 @@
+[
+ {
+  "slug": "ripgrep",
+  "name": "ripgrep",
+  "repo": "https://github.com/BurntSushi/ripgrep",
+  "replaces": "grep / ag / ack",
+  "category": "CLI & Unix utilities",
+  "description": "Recursive regex search that respects .gitignore, with smart filtering and encoding detection.",
+  "improvement": "README benchmark: ~10.7x faster than GNU grep, 5.4x ag, 35.9x ack on the same corpus.",
+  "hn": [
+   12564442
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "BurntSushi/ripgrep",
+  "stars": 71064,
+  "forks": 3146,
+  "archived": false,
+  "license": "Unlicense",
+  "language": "Rust",
+  "pushed_at": "2026-11-24",
+  "repo_topics": [
+   "cli",
+   "command-line",
+   "command-line-tool",
+   "gitignore",
+   "grep",
+   "recursively-search",
+   "regex",
+   "ripgrep",
+   "rust",
+   "search"
+  ],
+  "repo_description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+  "hn_title": "Ripgrep – A new command line search tool",
+  "hn_points": 740,
+  "hn_date": "2016-09-23",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "fd",
+  "name": "fd",
+  "repo": "https://github.com/sharkdp/fd",
+  "replaces": "find",
+  "category": "CLI & Unix utilities",
+  "description": "Simple, fast, user-friendly file finder with sensible defaults.",
+  "improvement": "README bench: 0.85 s vs find 19.9 s (~23x) over ~4M files; parallel traversal.",
+  "hn": [
+   43410692
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "sharkdp/fd",
+  "stars": 45412,
+  "forks": 1380,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-13",
+  "repo_topics": [
+   "cli",
+   "command-line",
+   "filesystem",
+   "hacktoberfest",
+   "regex",
+   "rust",
+   "search",
+   "terminal",
+   "tool"
+  ],
+  "repo_description": "A simple, fast and user-friendly alternative to 'find'",
+  "hn_title": "fd: A simple, fast and user-friendly alternative to 'find'",
+  "hn_points": 718,
+  "hn_date": "2025-03-19",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "bat",
+  "name": "bat",
+  "repo": "https://github.com/sharkdp/bat",
+  "replaces": "cat",
+  "category": "CLI & Unix utilities",
+  "description": "cat clone with syntax highlighting, line numbers, Git integration and automatic paging.",
+  "improvement": "Not a speed play: syntax colours, git diff markers, paging and passthrough fallbacks make it a drop-in everyday viewer.",
+  "hn": [
+   45485826
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "sharkdp/bat",
+  "stars": 61821,
+  "forks": 2024,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_topics": [
+   "cli",
+   "command-line",
+   "git",
+   "hacktoberfest",
+   "rust",
+   "syntax-highlighting",
+   "terminal",
+   "tool"
+  ],
+  "repo_description": "A cat(1) clone with wings.",
+  "hn_title": "Bat: Cat with syntax highlighting",
+  "hn_points": 191,
+  "hn_date": "2025-10-06",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "eza",
+  "name": "eza",
+  "repo": "https://github.com/eza-community/eza",
+  "replaces": "ls / exa",
+  "category": "CLI & Unix utilities",
+  "description": "Modern ls replacement: colours, icons, git status, tree view, extended attributes.",
+  "improvement": "Feature-rich, actively maintained successor to exa; HN thread notes eza has ~5x exa's downloads. No speed claim.",
+  "hn": [
+   41031112
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "eza-community/eza",
+  "stars": 24278,
+  "forks": 592,
+  "archived": false,
+  "license": "EUPL-1.2",
+  "language": "Rust",
+  "pushed_at": "2026-08-06",
+  "repo_topics": [
+   "color",
+   "command-line",
+   "files",
+   "hacktoberfest",
+   "icons",
+   "ls",
+   "nerd-fonts",
+   "rust",
+   "terminal",
+   "tools"
+  ],
+  "repo_description": "A modern alternative to ls",
+  "hn_title": "Eza: A modern, maintained replacement for ls",
+  "hn_points": 291,
+  "hn_date": "2024-07-22",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "zoxide",
+  "name": "zoxide",
+  "repo": "https://github.com/ajeetdsouza/zoxide",
+  "replaces": "z / autojump",
+  "category": "CLI & Unix utilities",
+  "description": "Smarter cd command with frecency ranking and shell integration.",
+  "improvement": "Any-shell single binary; better ranking and path handling than shell-script autojump (no benchmark claimed).",
+  "hn": [
+   45342943
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "ajeetdsouza/zoxide",
+  "stars": 41087,
+  "forks": 1059,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-03",
+  "repo_topics": [
+   "autojump",
+   "bash",
+   "cli",
+   "command-line",
+   "command-line-tool",
+   "elvish",
+   "fasd",
+   "fish",
+   "fish-shell",
+   "fzf",
+   "hacktoberfest",
+   "jump",
+   "nushell",
+   "powershell",
+   "rust",
+   "shell",
+   "xonsh",
+   "xontrib",
+   "z",
+   "zsh"
+  ],
+  "repo_description": "A smarter cd command. Supports all major shells.",
+  "hn_title": "Zoxide: A Better CD Command",
+  "hn_points": 324,
+  "hn_date": "2025-09-23",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "delta",
+  "name": "delta",
+  "repo": "https://github.com/dandavison/delta",
+  "replaces": "diff / git pager",
+  "category": "CLI & Unix utilities",
+  "description": "Syntax-highlighting pager for git, diff, grep and blame output.",
+  "improvement": "Readability: side-by-side view, line numbers, syntax highlight, hyperlinks (no speed claim).",
+  "hn": [
+   42091365
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "dandavison/delta",
+  "stars": 33076,
+  "forks": 745,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "color-themes",
+   "delta",
+   "diff",
+   "git",
+   "git-delta",
+   "pager",
+   "rust",
+   "syntax-highlighter",
+   "tui"
+  ],
+  "repo_description": "An interface for git, diff, blame, grep/ripgrep, and local code review",
+  "hn_title": "Delta: A syntax-highlighting pager for Git, diff, grep, and blame output",
+  "hn_points": 314,
+  "hn_date": "2024-11-09",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "difftastic",
+  "name": "difftastic",
+  "repo": "https://github.com/Wilfred/difftastic",
+  "replaces": "diff",
+  "category": "CLI & Unix utilities",
+  "description": "Structural diff that parses code with tree-sitter and compares syntax trees (30+ languages).",
+  "improvement": "Ignores formatting-only changes; trade-off: heavier than line diffs and can use a lot of memory.",
+  "hn": [
+   39778412
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "Wilfred/difftastic",
+  "stars": 26396,
+  "forks": 569,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-03",
+  "repo_topics": [
+   "diff",
+   "tree-sitter"
+  ],
+  "repo_description": "a structural diff that understands syntax 🟥🟩",
+  "hn_title": "Difftastic, a structural diff tool that understands syntax",
+  "hn_points": 1188,
+  "hn_date": "2024-03-21",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "just",
+  "name": "just",
+  "repo": "https://github.com/casey/just",
+  "replaces": "make (partial)",
+  "category": "Dev tooling & VCS",
+  "description": "Command runner with a readable justfile recipe syntax.",
+  "improvement": "No tabs/.PHONY, shebang recipes, cross-platform, single binary; simpler than make for task running.",
+  "hn": [
+   42351101
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "casey/just",
+  "stars": 37125,
+  "forks": 972,
+  "archived": false,
+  "license": "CC0-1.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_topics": [],
+  "repo_description": "🤖 Just a command runner",
+  "hn_title": "Just: Just a Command Runner",
+  "hn_points": 602,
+  "hn_date": "2024-12-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "uutils-coreutils",
+  "name": "uutils coreutils",
+  "repo": "https://github.com/uutils/coreutils",
+  "replaces": "GNU coreutils",
+  "category": "CLI & Unix utilities",
+  "description": "Cross-platform Rust rewrite of the GNU coreutils suite (100+ utilities).",
+  "improvement": "Memory safety and Windows/macOS support; Debian ran its coreutils on uutils in 2021 (HN).",
+  "hn": [
+   26396798
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "uutils/coreutils",
+  "stars": 24528,
+  "forks": 2280,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "busybox",
+   "command-line-tool",
+   "coreutils",
+   "cross-platform",
+   "gnu-coreutils",
+   "rust"
+  ],
+  "repo_description": "Cross-platform Rust rewrite of the GNU coreutils",
+  "hn_title": "Debian Running on Rust Coreutils",
+  "hn_points": 492,
+  "hn_date": "2021-03-09",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "sudo-rs",
+  "name": "sudo-rs",
+  "repo": "https://github.com/trifectatechfoundation/sudo-rs",
+  "replaces": "sudo / su",
+  "category": "Systems & containers",
+  "description": "Memory-safe sudo and su implementation in Rust.",
+  "improvement": "Security: memory safety; drop-in subset of sudo, some features still missing.",
+  "hn": [
+   35754762
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "trifectatechfoundation/sudo-rs",
+  "stars": 4534,
+  "forks": 198,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [],
+  "repo_description": "A safety oriented and memory safe implementation of sudo and su",
+  "hn_title": "sudo and su Being Rewritten in Rust for Memory Safety",
+  "hn_points": 164,
+  "hn_date": "2023-04-30",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "gitoxide",
+  "name": "gitoxide",
+  "repo": "https://github.com/GitoxideLabs/gitoxide",
+  "replaces": "git",
+  "category": "Dev tooling & VCS",
+  "description": "Pure-Rust Git implementation (gix library + gitoxide CLI).",
+  "improvement": "HN 2022: Linux kernel clone in 30 s, 4.8x faster than Git in gitoxide's comparison; memory safe.",
+  "hn": [
+   24139816
+  ],
+  "sources": [
+   "hn",
+   "github-search"
+  ],
+  "full_name": "GitoxideLabs/gitoxide",
+  "stars": 12254,
+  "forks": 627,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "blazingly-fast",
+   "built-with-rust",
+   "cli",
+   "git",
+   "version-control"
+  ],
+  "repo_description": "A tasteful, lean, fast & safe pure Rust implementation of Git",
+  "hn_title": "Gitoxide: Pure Rust Implementation of Git",
+  "hn_points": 259,
+  "hn_date": "2020-08-13",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "helix",
+  "name": "Helix",
+  "repo": "https://github.com/helix-editor/helix",
+  "replaces": "Vim / Neovim / Kakoune",
+  "category": "Shells, terminals & editors",
+  "description": "Post-modern modal text editor with built-in LSP, tree-sitter and multi-cursor editing.",
+  "improvement": "Works without plugin/config setup: built-in LSP + tree-sitter + multi-selections; modal editing rebuilt in Rust.",
+  "hn": [
+   27358479
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "helix-editor/helix",
+  "stars": 47300,
+  "forks": 4021,
+  "archived": false,
+  "license": "MPL-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-11-30",
+  "repo_topics": [
+   "kakoune",
+   "rust",
+   "text-editor",
+   "vim"
+  ],
+  "repo_description": "A post-modern modal text editor.",
+  "hn_title": "Helix: a post-modern modal text editor",
+  "hn_points": 657,
+  "hn_date": "2021-06-02",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "alacritty",
+  "name": "Alacritty",
+  "repo": "https://github.com/alacritty/alacritty",
+  "replaces": "terminal emulators (termite)",
+  "category": "Shells, terminals & editors",
+  "description": "Cross-platform GPU (OpenGL) terminal emulator.",
+  "improvement": "GPU rendering for low latency/high frame rate; HN thread was mixed on real-world gains vs other terminals.",
+  "hn": [
+   13338592
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "alacritty/alacritty",
+  "stars": 66487,
+  "forks": 3739,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-10",
+  "repo_topics": [
+   "bsd",
+   "gpu",
+   "linux",
+   "macos",
+   "opengl",
+   "rust",
+   "terminal",
+   "terminal-emulators",
+   "vte",
+   "windows"
+  ],
+  "repo_description": "A cross-platform, OpenGL terminal emulator.",
+  "hn_title": "Show HN: Alacritty, a GPU-accelerated terminal emulator written in Rust",
+  "hn_points": 1170,
+  "hn_date": "2017-01-07",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "zellij",
+  "name": "Zellij",
+  "repo": "https://github.com/zellij-org/zellij",
+  "replaces": "tmux",
+  "category": "Shells, terminals & editors",
+  "description": "Terminal workspace and multiplexer with layouts, floating panes, WASM plugins and session resurrection.",
+  "improvement": "UX features (layouts, floating panes, WebAssembly plugins, serializable sessions), not a speed claim.",
+  "hn": [
+   26902430
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "zellij-org/zellij",
+  "stars": 36659,
+  "forks": 1645,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "multiplexer",
+   "terminal",
+   "workspace"
+  ],
+  "repo_description": "A terminal workspace with batteries included",
+  "hn_title": "Zellij – A Terminal Workspace and Multiplexer",
+  "hn_points": 414,
+  "hn_date": "2021-04-22",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "fish-4-0",
+  "name": "fish 4.0",
+  "repo": "https://github.com/fish-shell/fish-shell",
+  "replaces": "fish (C++ codebase)",
+  "category": "Shells, terminals & editors",
+  "description": "fish shell ported from C++ to Rust (4.0).",
+  "improvement": "57K lines C++ -> 75K lines Rust; slightly better runtime performance, lower memory ceiling; memory safety (HN 42535217).",
+  "hn": [
+   42535217
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "fish-shell/fish-shell",
+  "stars": 34671,
+  "forks": 2449,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_topics": [
+   "fish",
+   "rust",
+   "shell",
+   "terminal"
+  ],
+  "repo_description": "The user-friendly command line shell.",
+  "hn_title": "Fish 4.0: The Fish of Theseus",
+  "hn_points": 906,
+  "hn_date": "2024-12-29",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "ruff",
+  "name": "ruff",
+  "repo": "https://github.com/astral-sh/ruff",
+  "replaces": "Flake8 / Black / isort",
+  "category": "Dev tooling & VCS",
+  "description": "Extremely fast Python linter and formatter.",
+  "improvement": "README: 10-100x faster than Flake8/Black, single tool replacing several.",
+  "hn": [
+   34788020
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "astral-sh/ruff",
+  "stars": 51970,
+  "forks": 2866,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "linter",
+   "pep8",
+   "python",
+   "python3",
+   "ruff",
+   "rust",
+   "rustpython",
+   "static-analysis",
+   "static-code-analysis",
+   "style-guide",
+   "styleguide"
+  ],
+  "repo_description": "An extremely fast Python linter and code formatter, written in Rust.",
+  "hn_title": "Ruff: A fast Python linter, written in Rust",
+  "hn_points": 210,
+  "hn_date": "2023-02-14",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "uv",
+  "name": "uv",
+  "repo": "https://github.com/astral-sh/uv",
+  "replaces": "pip / Poetry / pyenv / pipx",
+  "category": "Dev tooling & VCS",
+  "description": "Python package and project manager in Rust.",
+  "improvement": "README: 10-100x faster than pip; single binary replacing multiple Python tools.",
+  "hn": [
+   44357411
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "astral-sh/uv",
+  "stars": 93368,
+  "forks": 3997,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "packaging",
+   "python",
+   "resolver",
+   "uv"
+  ],
+  "repo_description": "An extremely fast Python package and project manager, written in Rust.",
+  "hn_title": "uv: An extremely fast Python package and project manager, written in Rust",
+  "hn_points": 753,
+  "hn_date": "2025-06-23",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "oxlint-oxc",
+  "name": "oxlint (Oxc)",
+  "repo": "https://github.com/oxc-project/oxc",
+  "replaces": "ESLint",
+  "category": "Dev tooling & VCS",
+  "description": "Rust JS/TS toolchain: parser, transformer, linter (oxlint) and formatter (oxfmt).",
+  "improvement": "Oxc benchmarks: Oxlint 50-100x faster than ESLint (by cores); parser 3x SWC / 5x Biome; transformer 40x Babel with ~70% less memory.",
+  "hn": [
+   38652887
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "oxc-project/oxc",
+  "stars": 23875,
+  "forks": 1534,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "compiler",
+   "javascript",
+   "linter",
+   "minifier",
+   "parser",
+   "transpiler",
+   "typescript"
+  ],
+  "repo_description": "⚓ A collection of high-performance JavaScript tools.",
+  "hn_title": "Oxlint – JavaScript linter written in Rust",
+  "hn_points": 299,
+  "hn_date": "2023-12-15",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "biome",
+  "name": "Biome",
+  "repo": "https://github.com/biomejs/biome",
+  "replaces": "Prettier / ESLint",
+  "category": "Dev tooling & VCS",
+  "description": "Fast JS/TS formatter and linter toolchain (fork of Rome).",
+  "improvement": "Official benchmarks: ~25x faster than Prettier on M1.",
+  "hn": [
+   37307495
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "biomejs/biome",
+  "stars": 26386,
+  "forks": 1480,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "css",
+   "formatter",
+   "javascript",
+   "json",
+   "jsx",
+   "linter",
+   "static-code-analysis",
+   "typescript",
+   "web"
+  ],
+  "repo_description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+  "hn_title": "Biome",
+  "hn_points": 36,
+  "hn_date": "2023-08-29",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "pydantic-core-pydantic-v2",
+  "name": "pydantic-core (Pydantic V2)",
+  "repo": "https://github.com/pydantic/pydantic-core",
+  "replaces": "Pydantic V1 (Python)",
+  "category": "Dev tooling & VCS",
+  "description": "Rust validation core behind Pydantic V2.",
+  "improvement": "Pydantic blog: V2 is 5-50x faster than V1.",
+  "hn": [
+   35490449
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "pydantic/pydantic-core",
+  "stars": 1849,
+  "forks": 337,
+  "archived": true,
+  "license": "MIT",
+  "language": "Python",
+  "pushed_at": "2026-01-07",
+  "repo_topics": [
+   "json-schema",
+   "parsing",
+   "pydantic",
+   "rust",
+   "schema",
+   "validation"
+  ],
+  "repo_description": "Core validation logic for pydantic written in rust",
+  "hn_title": "Pydantic V2 rewritten in Rust is 5-50x faster than Pydantic V1",
+  "hn_points": 137,
+  "hn_date": "2023-04-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "tauri",
+  "name": "Tauri",
+  "repo": "https://github.com/tauri-apps/tauri",
+  "replaces": "Electron",
+  "category": "Desktop apps",
+  "description": "Desktop app framework using the system WebView instead of bundling Chromium.",
+  "improvement": "No bundled Chromium: HN thread reports ~2.6 MB app / ~25 MB RAM vs ~100 MB Electron hello-world.",
+  "hn": [
+   26194990
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "tauri-apps/tauri",
+  "stars": 113760,
+  "forks": 4299,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "app-framework",
+   "cross-platform",
+   "desktop",
+   "gui",
+   "high-performance",
+   "mobile",
+   "rust",
+   "web-frontend",
+   "webview"
+  ],
+  "repo_description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+  "hn_title": "Tauri: An Electron alternative written in Rust",
+  "hn_points": 1113,
+  "hn_date": "2021-02-19",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "prek",
+  "name": "prek",
+  "repo": "https://github.com/j178/prek",
+  "replaces": "pre-commit",
+  "category": "Dev tooling & VCS",
+  "description": "Fast Git hook manager, drop-in compatible with pre-commit configs.",
+  "improvement": "Benchmark: 1,942 ms pre-commit -> 80 ms final (24.3x faster, 94.8% less time); single binary.",
+  "hn": [
+   46873138
+  ],
+  "sources": [
+   "hn",
+   "github-search"
+  ],
+  "full_name": "j178/prek",
+  "stars": 8963,
+  "forks": 271,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "git",
+   "git-hooks",
+   "pre-commit"
+  ],
+  "repo_description": "⚡ A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined.",
+  "hn_title": "Prek: A better, faster, drop-in pre-commit replacement, engineered in Rust",
+  "hn_points": 291,
+  "hn_date": "2026-02-03",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "tsrs",
+  "name": "tsrs",
+  "repo": "https://github.com/oxc-project/tsrs",
+  "replaces": "TypeScript 7 compiler (tsc)",
+  "category": "Dev tooling & VCS",
+  "description": "Rust port of the TypeScript 7 type checker (Cloudflare/Oxc).",
+  "improvement": "Blog: up to 8x faster and ~70% less memory vs TypeScript 7; VS Code compile 5.28 s -> 1.73 s (~3x).",
+  "hn": [
+   50165953
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "oxc-project/tsrs",
+  "stars": 3729,
+  "forks": 95,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [],
+  "repo_description": "Rust port of the TypeScript 7 type checker",
+  "hn_title": "Tsrs: A Port of TypeScript to Rust",
+  "hn_points": 437,
+  "hn_date": "2026-10-20",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "bun-rust-rewrite",
+  "name": "Bun (Rust rewrite)",
+  "repo": "https://github.com/oven-sh/bun",
+  "replaces": "Bun (Zig)",
+  "category": "Languages & runtimes",
+  "description": "JS/TS runtime and toolkit rewritten from Zig to Rust (v1.4).",
+  "improvement": "Fixes 128 bugs; binaries 3.8-6.8 MB smaller (~20% on Linux/Windows), 2-5% faster, less memory/stack.",
+  "hn": [
+   48837877
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "oven-sh/bun",
+  "stars": 97335,
+  "forks": 5237,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "bun",
+   "bundler",
+   "javascript",
+   "javascriptcore",
+   "jsx",
+   "nodejs",
+   "npm",
+   "react",
+   "rust",
+   "rust-lang",
+   "transpiler",
+   "typescript"
+  ],
+  "repo_description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+  "hn_title": "Rewriting Bun in Rust",
+  "hn_points": 795,
+  "hn_date": "2026-07-09",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "ast-grep",
+  "name": "ast-grep",
+  "repo": "https://github.com/ast-grep/ast-grep",
+  "replaces": "tree-sitter (parsing) / code search tools",
+  "category": "Dev tooling & VCS",
+  "description": "CLI for structural code search, lint and rewrite using tree-sitter; bundles a Rust tree-sitter reimplementation.",
+  "improvement": "tree-sitter reimplemented in Rust: 30% faster, incremental parse 5 ms -> 400 us on small edits.",
+  "hn": [
+   49060509
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "ast-grep/ast-grep",
+  "stars": 17121,
+  "forks": 551,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "ast",
+   "babel",
+   "codemod",
+   "codereview",
+   "command-line",
+   "command-line-tool",
+   "grep",
+   "linter",
+   "refactoring",
+   "rust",
+   "search",
+   "static-analysis",
+   "structural-search",
+   "tree-sitter",
+   "typescript"
+  ],
+  "repo_description": "⚡A CLI tool for code structural search, lint and rewriting. Written in Rust",
+  "hn_title": "How AST-grep Rewrote Tree-sitter in Rust and Made It 30% Faster",
+  "hn_points": 93,
+  "hn_date": "2026-07-27",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "mold-3-0",
+  "name": "mold 3.0",
+  "repo": "https://github.com/rui314/mold",
+  "replaces": "mold (C++ linker)",
+  "category": "Dev tooling & VCS",
+  "description": "High-speed Unix linker rewritten in Rust.",
+  "improvement": "v3.0 benchmarks: 4.9x faster than LLVM lld, 1.9x faster than wild; memory safety.",
+  "hn": [
+   49963385
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "rui314/mold",
+  "stars": 17827,
+  "forks": 599,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [],
+  "repo_description": "mold 🦠: A Modern Linker in Rust 🦀",
+  "hn_title": "Mold Linker Version 3.0.0 Release – Rewritten in Rust",
+  "hn_points": 247,
+  "hn_date": "2026-10-05",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "polars",
+  "name": "Polars",
+  "repo": "https://github.com/pola-rs/polars",
+  "replaces": "pandas",
+  "category": "Databases & data infra",
+  "description": "Rust DataFrame/query engine with a Python API.",
+  "improvement": "pola.rs benchmark: Polars 34.63 s vs DuckDB 2.0 42.12 s, DataFusion 78.04 s, pandas DNF; HN user ~1 min -> ~1 s.",
+  "hn": [
+   38920043
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "pola-rs/polars",
+  "stars": 40797,
+  "forks": 3332,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "arrow",
+   "dataframe",
+   "dataframe-library",
+   "dataframes",
+   "out-of-core",
+   "polars",
+   "python",
+   "rust"
+  ],
+  "repo_description": "Extremely fast Query Engine for DataFrames, written in Rust",
+  "hn_title": "Polars",
+  "hn_points": 981,
+  "hn_date": "2024-01-09",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "limbo-turso-database",
+  "name": "Limbo / Turso Database",
+  "repo": "https://github.com/tursodatabase/limbo",
+  "replaces": "SQLite",
+  "category": "Databases & data infra",
+  "description": "SQLite rewritten in Rust (Turso Database).",
+  "improvement": "Early stage: async I/O, MVCC BEGIN CONCURRENT, vector search; HN 506 ns vs SQLite 620 ns on a trivial SELECT; SQL subset incomplete; binary 6 MB vs 1.6 MB.",
+  "hn": [
+   42378843
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "tursodatabase/turso",
+  "stars": 25592,
+  "forks": 1616,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "database",
+   "embedded-database",
+   "sql",
+   "sqlite3",
+   "webassembly"
+  ],
+  "repo_description": "A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.",
+  "hn_title": "Limbo: A complete rewrite of SQLite in Rust",
+  "hn_points": 351,
+  "hn_date": "2024-12-11",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "pgrust",
+  "name": "pgrust",
+  "repo": "https://github.com/malisper/pgrust",
+  "replaces": "PostgreSQL",
+  "category": "Databases & data infra",
+  "description": "Postgres rewritten in Rust (LLM-assisted).",
+  "improvement": "Author: passes 100% of PG regression tests, 50% faster transactions, ~300x analytical; contested: ClickBench removed it alleging per-query kernels/result caching.",
+  "hn": [
+   48841676
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "malisper/pgrust",
+  "stars": 6755,
+  "forks": 284,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-11-18",
+  "repo_topics": [
+   "ai-assisted-development",
+   "database",
+   "postgres",
+   "postgresql",
+   "rust"
+  ],
+  "repo_description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
+  "hn_title": "Postgres rewritten in Rust, now passing 100% of the Postgres regression tests",
+  "hn_points": 832,
+  "hn_date": "2026-07-09",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "meilisearch",
+  "name": "Meilisearch",
+  "repo": "https://github.com/meilisearch/meilisearch",
+  "replaces": "Elasticsearch / Algolia",
+  "category": "Databases & data infra",
+  "description": "Zero-config full-text and hybrid search engine.",
+  "improvement": "README: search-as-you-type <50 ms; simple single-binary setup.",
+  "hn": [
+   34707727
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "meilisearch/meilisearch",
+  "stars": 60236,
+  "forks": 2825,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "ai",
+   "api",
+   "app-search",
+   "database",
+   "enterprise-search",
+   "faceting",
+   "full-text-search",
+   "fuzzy-search",
+   "geosearch",
+   "hybrid-search",
+   "instantsearch",
+   "search",
+   "search-as-you-type",
+   "search-engine",
+   "semantic-search",
+   "site-search",
+   "typo-tolerance",
+   "vector-database",
+   "vector-search",
+   "vectors"
+  ],
+  "repo_description": "A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.",
+  "hn_title": "Meilisearch 1.0 – Open-source search engine built in Rust",
+  "hn_points": 448,
+  "hn_date": "2023-02-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rustdesk",
+  "name": "RustDesk",
+  "repo": "https://github.com/rustdesk/rustdesk",
+  "replaces": "TeamViewer / AnyDesk",
+  "category": "Networking & security",
+  "description": "Open-source remote desktop with self-hostable relay server.",
+  "improvement": "Self-hosted relay and no vendor lock-in; no verified speed benchmark.",
+  "hn": [
+   31456007
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "rustdesk/rustdesk",
+  "stars": 136001,
+  "forks": 22430,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "android",
+   "anydesk",
+   "dart",
+   "flatpak",
+   "flutter",
+   "flutter-apps",
+   "ios",
+   "linux",
+   "macos",
+   "p2p",
+   "rdp",
+   "remote-control",
+   "remote-desktop",
+   "rust",
+   "rust-lang",
+   "teamviewer",
+   "vnc",
+   "wayland",
+   "windows"
+  ],
+  "repo_description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+  "hn_title": "Rustdesk – Remote desktop software, an open source TeamViewer alternative",
+  "hn_points": 421,
+  "hn_date": "2022-05-21",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "innernet",
+  "name": "Innernet",
+  "repo": "https://github.com/tonarino/innernet",
+  "replaces": "Tailscale",
+  "category": "Networking & security",
+  "description": "Private network system built on WireGuard.",
+  "improvement": "Self-hosted alternative to Tailscale with no central SaaS dependency; not a code rewrite.",
+  "hn": [
+   26628285
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "tonarino/innernet",
+  "stars": 5592,
+  "forks": 219,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-11-11",
+  "repo_topics": [],
+  "repo_description": "A private network system that uses WireGuard under the hood.",
+  "hn_title": "Innernet: open source Rust based Tailscale alternative",
+  "hn_points": 265,
+  "hn_date": "2021-03-30",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "youki",
+  "name": "youki",
+  "repo": "https://github.com/youki-dev/youki",
+  "replaces": "runc",
+  "category": "Systems & containers",
+  "description": "Experimental OCI container runtime written in Rust.",
+  "improvement": "OCI-compatible low-level runtime; passes runc's integration test suite; memory safety (no speed claim).",
+  "hn": [
+   29780132
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "youki-dev/youki",
+  "stars": 7755,
+  "forks": 514,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_topics": [
+   "containers",
+   "docker",
+   "kubernetes",
+   "oci",
+   "rust"
+  ],
+  "repo_description": "A container runtime written in Rust",
+  "hn_title": "Hello, Youki",
+  "hn_points": 242,
+  "hn_date": "2022-01-03",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rustpython",
+  "name": "RustPython",
+  "repo": "https://github.com/RustPython/RustPython",
+  "replaces": "CPython",
+  "category": "Languages & runtimes",
+  "description": "Python interpreter written in Rust.",
+  "improvement": "Pure-Rust Python implementation (embedding, WASM); not fully compatible yet, no speed claim.",
+  "hn": [
+   39286458
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "RustPython/RustPython",
+  "stars": 22550,
+  "forks": 1517,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "compiler",
+   "hacktoberfest",
+   "interpreter",
+   "jit",
+   "language",
+   "python-language",
+   "python3",
+   "rust",
+   "wasm"
+  ],
+  "repo_description": "A Python Interpreter written in Rust",
+  "hn_title": "RustPython",
+  "hn_points": 607,
+  "hn_date": "2024-02-07",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "candle",
+  "name": "Candle",
+  "repo": "https://github.com/huggingface/candle",
+  "replaces": "PyTorch (lighter)",
+  "category": "AI & ML",
+  "description": "Minimalist Rust ML framework with CUDA/Metal backends.",
+  "improvement": "Lightweight ML framework; no speed comparison claimed.",
+  "hn": [
+   37049198
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "huggingface/candle",
+  "stars": 21564,
+  "forks": 1935,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [],
+  "repo_description": "Minimalist ML framework for Rust",
+  "hn_title": "Candle: Torch Replacement in Rust",
+  "hn_points": 365,
+  "hn_date": "2023-08-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rustls",
+  "name": "rustls",
+  "repo": "https://github.com/rustls/rustls",
+  "replaces": "OpenSSL",
+  "category": "Networking & security",
+  "description": "Memory-safe TLS library in Rust.",
+  "improvement": "Memory safety and modern protocol defaults without C OpenSSL bindings; no speed benchmark quoted.",
+  "hn": [
+   12064022
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "rustls/rustls",
+  "stars": 7945,
+  "forks": 992,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_topics": [
+   "cryptography",
+   "rust",
+   "ssl",
+   "tls"
+  ],
+  "repo_description": "A modern TLS library in Rust",
+  "hn_title": "Rustls: new, modern TLS library written in Rust",
+  "hn_points": 287,
+  "hn_date": "2016-07-10",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "starship",
+  "name": "Starship",
+  "repo": "https://github.com/starship/starship",
+  "replaces": "Spaceship / shell prompts",
+  "category": "Shells, terminals & editors",
+  "description": "Minimal, fast, highly customizable cross-shell prompt.",
+  "improvement": "Single Rust binary, works on any shell; not a rewrite of one tool.",
+  "hn": [
+   44364874
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "starship/starship",
+  "stars": 61188,
+  "forks": 2874,
+  "archived": false,
+  "license": "ISC",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "bash",
+   "fish",
+   "fish-prompt",
+   "fish-theme",
+   "oh-my-zsh",
+   "powershell",
+   "rust",
+   "shell-prompt",
+   "starship",
+   "zsh",
+   "zsh-prompt",
+   "zsh-theme"
+  ],
+  "repo_description": "☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
+  "hn_title": "Starship: A minimal, fast, and customizable prompt for any shell",
+  "hn_points": 465,
+  "hn_date": "2025-06-24",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "lux",
+  "name": "Lux",
+  "repo": "https://github.com/lux-db/lux",
+  "replaces": "Redis",
+  "category": "Databases & data infra",
+  "description": "Redis-compatible in-memory key-value store with native vector support.",
+  "improvement": "README: up to 10x faster than Redis; ~1 MB Docker image (HN thread).",
+  "hn": [
+   47391982
+  ],
+  "sources": [
+   "hn"
+  ],
+  "full_name": "lux-db/lux",
+  "stars": 289,
+  "forks": 19,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-10-06",
+  "repo_topics": [
+   "database",
+   "dragonflydb",
+   "embeddings",
+   "lux",
+   "postgres",
+   "redis",
+   "rust",
+   "supabase",
+   "vector"
+  ],
+  "repo_description": "A Redis-compatable key-value store. Up to 10x faster. Native vector support.",
+  "hn_title": "Show HN: Lux – Drop-in Redis replacement in Rust. 5.6x faster, ~1MB Docker image",
+  "hn_points": 59,
+  "hn_date": "2026-03-16",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "swc",
+  "name": "SWC",
+  "repo": "https://github.com/swc-project/swc",
+  "replaces": "Babel / TypeScript compiler",
+  "category": "Dev tooling & VCS",
+  "description": "Rust platform for the web: JS/TS parser, transformer, bundler and minifier.",
+  "improvement": "Much faster than Babel; the HN thread disputes the 20x claim.",
+  "hn": [
+   18746591
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "swc-project/swc",
+  "stars": 34227,
+  "forks": 1594,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "babel",
+   "compiler",
+   "ecmascript",
+   "ecmascript-parser",
+   "javascript",
+   "parser",
+   "rust",
+   "swc",
+   "typescript",
+   "typescript-compiler",
+   "typescript-parser"
+  ],
+  "repo_description": "Rust-based platform for the Web",
+  "hn_title": "Speedy Web Compiler – A Rust port of Babel and Closure Compiler",
+  "hn_points": 382,
+  "hn_date": "2018-12-23",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "dprint",
+  "name": "dprint",
+  "repo": "https://github.com/dprint/dprint",
+  "replaces": "Prettier",
+  "category": "Dev tooling & VCS",
+  "description": "Pluggable, configurable code formatting platform (JS/TS, JSON, Markdown, etc.).",
+  "improvement": "Fast Rust formatter; HN notes 40x speedup only with cache enabled.",
+  "hn": [
+   31160722
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "dprint/dprint",
+  "stars": 4163,
+  "forks": 126,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-14",
+  "repo_topics": [
+   "formatter"
+  ],
+  "repo_description": "Pluggable and configurable code formatting platform that unifies all your formatters.",
+  "hn_title": "Speeding up Prettier locally and on your CI with dprint",
+  "hn_points": 201,
+  "hn_date": "2022-04-26",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "tokei",
+  "name": "tokei",
+  "repo": "https://github.com/XAMPPRocky/tokei",
+  "replaces": "cloc",
+  "category": "CLI & Unix utilities",
+  "description": "Fast code statistics tool (lines, blanks, comments) across 150+ languages.",
+  "improvement": "Parallel Rust counting, fast; no verified benchmark here.",
+  "hn": [
+   23599316
+  ],
+  "sources": [
+   "hn",
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "XAMPPRocky/tokei",
+  "stars": 15223,
+  "forks": 739,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-09-06",
+  "repo_topics": [
+   "badge",
+   "cli",
+   "cloc",
+   "code",
+   "command-line-tool",
+   "linux",
+   "macos",
+   "rust",
+   "sloc",
+   "statistics",
+   "tokei",
+   "windows"
+  ],
+  "repo_description": "Count your code, quickly.",
+  "hn_title": "Show HN: Tokei 12 – A fast and accurate code analysis tool",
+  "hn_points": 19,
+  "hn_date": "2020-06-22",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "pleco",
+  "name": "Pleco",
+  "repo": "https://github.com/pleco-rs/Pleco",
+  "replaces": "Stockfish",
+  "category": "Media, graphics & games",
+  "description": "UCI chess engine that is a Rust-based rewrite of Stockfish.",
+  "improvement": "Goal is Stockfish-level strength in Rust; no independent benchmark verified.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "pleco-rs/Pleco",
+  "stars": 435,
+  "forks": 43,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-02-22",
+  "repo_topics": [
+   "ai",
+   "board",
+   "bot",
+   "chess",
+   "chess-engine",
+   "crates",
+   "crates-io",
+   "engine",
+   "library",
+   "pleco",
+   "pleco-crate",
+   "rust",
+   "uci"
+  ],
+  "repo_description": "A Rust-based re-write of the Stockfish Chess Engine",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "quickwit",
+  "name": "Quickwit",
+  "repo": "https://github.com/quickwit-oss/quickwit",
+  "replaces": "Elasticsearch",
+  "category": "Databases & data infra",
+  "description": "Cloud-native search engine for observability logs, built on Tantivy.",
+  "improvement": "Single binary, searches object storage directly; no independent speed benchmark.",
+  "hn": [
+   38902042
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "quickwit-oss/quickwit",
+  "stars": 11876,
+  "forks": 644,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "big-data",
+   "cloud-native",
+   "cloud-storage",
+   "distributed-tracing",
+   "log-management",
+   "logs",
+   "open-source",
+   "rust",
+   "search-engine",
+   "tantivy"
+  ],
+  "repo_description": "Cloud-native OSS search engine for observability",
+  "hn_title": "Show HN: Quickwit – OSS Alternative to Elasticsearch, Splunk, Datadog",
+  "hn_points": 145,
+  "hn_date": "2024-01-07",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "drill",
+  "name": "drill",
+  "repo": "https://github.com/fcsonline/drill",
+  "replaces": "Apache JMeter",
+  "category": "Networking & security",
+  "description": "HTTP load testing application driven by YAML scenarios.",
+  "improvement": "No JVM or GUI needed; YAML test definitions (no verified perf comparison).",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "fcsonline/drill",
+  "stars": 2318,
+  "forks": 118,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-10-13",
+  "repo_topics": [
+   "http",
+   "jmeter",
+   "performance",
+   "performance-testing",
+   "rust",
+   "tester"
+  ],
+  "repo_description": "Drill is an HTTP load testing application written in Rust",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "frawk",
+  "name": "frawk",
+  "repo": "https://github.com/ezrosent/frawk",
+  "replaces": "awk",
+  "category": "CLI & Unix utilities",
+  "description": "Efficient awk-like language with a JIT for structured data processing.",
+  "improvement": "README claims faster than gawk/mawk on large CSV/TSV workloads (author benchmarks).",
+  "hn": [
+   30343373
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "ezrosent/frawk",
+  "stars": 1317,
+  "forks": 44,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2025-09-26",
+  "repo_topics": [],
+  "repo_description": "an efficient awk-like language",
+  "hn_title": "Frawk: A fast, JITted, statically-typed AWK written in Rust",
+  "hn_points": 145,
+  "hn_date": "2022-02-15",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "ion",
+  "name": "Ion",
+  "repo": "https://github.com/redox-os/ion",
+  "replaces": "bash / PowerShell / fish",
+  "category": "Shells, terminals & editors",
+  "description": "Modern shell developed for RedoxOS, usable on *nix.",
+  "improvement": "Feature-rich shell; not a drop-in bash replacement.",
+  "hn": [
+   45958815
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "redox-os/ion",
+  "stars": 1659,
+  "forks": 141,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-11-23",
+  "repo_topics": [],
+  "repo_description": "Mirror of https://gitlab.redox-os.org/redox-os/ion",
+  "hn_title": "Ion: Modern System Shell in Rust",
+  "hn_points": 61,
+  "hn_date": "2025-11-18",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "nushell",
+  "name": "Nushell",
+  "repo": "https://github.com/nushell/nushell",
+  "replaces": "bash / PowerShell / fish",
+  "category": "Shells, terminals & editors",
+  "description": "Structured-data shell with typed pipelines and tables.",
+  "improvement": "Pipelines pass structured tables, not text; cross-platform; no speed claim.",
+  "hn": [
+   27525031
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "nushell/nushell",
+  "stars": 41289,
+  "forks": 2409,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "nushell",
+   "rust",
+   "shell"
+  ],
+  "repo_description": "A new type of shell",
+  "hn_title": "GitHub – nushell/nushell: A new type of shell",
+  "hn_points": 763,
+  "hn_date": "2021-06-16",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "cpc",
+  "name": "cpc",
+  "repo": "https://github.com/probablykasper/cpc",
+  "replaces": "bc",
+  "category": "CLI & Unix utilities",
+  "description": "Text calculator with unit conversion support.",
+  "improvement": "Friendly expression/unit UX; no perf claim.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "kasper9n/cpc",
+  "stars": 166,
+  "forks": 15,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-10-06",
+  "repo_topics": [
+   "calculator",
+   "cli",
+   "conversion",
+   "converter",
+   "library",
+   "math",
+   "package",
+   "units",
+   "units-converter",
+   "wasm",
+   "website"
+  ],
+  "repo_description": "Text calculator with support for units and conversion",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "eva",
+  "name": "eva",
+  "repo": "https://github.com/oppiliappan/eva",
+  "replaces": "bc",
+  "category": "CLI & Unix utilities",
+  "description": "Calculator REPL similar to bc(1).",
+  "improvement": "Interactive evaluator with functions and unit syntax; no perf claim.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "oppiliappan/eva",
+  "stars": 918,
+  "forks": 36,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2025-07-31",
+  "repo_topics": [
+   "calculator",
+   "cli",
+   "hacktoberfest",
+   "rust"
+  ],
+  "repo_description": "a calculator REPL, similar to bc(1)",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "oreboot",
+  "name": "oreboot",
+  "repo": "https://github.com/oreboot/oreboot",
+  "replaces": "coreboot",
+  "category": "Systems & containers",
+  "description": "Fork of coreboot with C removed, written in Rust.",
+  "improvement": "Memory safety for firmware; supports a subset of boards, work in progress.",
+  "hn": [
+   22196998
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "oreboot/oreboot",
+  "stars": 1816,
+  "forks": 116,
+  "archived": false,
+  "license": "GPL-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-07-13",
+  "repo_topics": [
+   "bootloader",
+   "firmware",
+   "hacktoberfest",
+   "linux",
+   "oreboot",
+   "os",
+   "riscv",
+   "rust"
+  ],
+  "repo_description": "oreboot is a fork of coreboot, with C removed, written in Rust.",
+  "hn_title": "Oreboot is coreboot without 'C', written in Rust",
+  "hn_points": 3,
+  "hn_date": "2020-01-31",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "xcp",
+  "name": "xcp",
+  "repo": "https://github.com/tarka/xcp",
+  "replaces": "cp",
+  "category": "CLI & Unix utilities",
+  "description": "Extended, parallel cp with progress and richer options.",
+  "improvement": "Parallel copying and more features; no verified benchmark.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "tarka/xcp",
+  "stars": 939,
+  "forks": 35,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-11-22",
+  "repo_topics": [
+   "command-line",
+   "copy-files",
+   "linux",
+   "solid-state-disks",
+   "sparse-files"
+  ],
+  "repo_description": "An extended `cp`",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "choose",
+  "name": "choose",
+  "repo": "https://github.com/theryangeary/choose",
+  "replaces": "cut / awk",
+  "category": "CLI & Unix utilities",
+  "description": "Human-friendly and fast cut alternative.",
+  "improvement": "Reverse/negative ranges, regex separators; author benchmarks vs cut.",
+  "hn": [
+   23427479
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "theryangeary/choose",
+  "stars": 2302,
+  "forks": 46,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-06-11",
+  "repo_topics": [],
+  "repo_description": "A human-friendly and fast alternative to cut (and sometimes awk)",
+  "hn_title": "Show HN: Choose – An alternative to cut and sometimes awk",
+  "hn_points": 87,
+  "hn_date": "2020-06-05",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "hck",
+  "name": "hck",
+  "repo": "https://github.com/sstadick/hck",
+  "replaces": "cut",
+  "category": "CLI & Unix utilities",
+  "description": "Sharp cut(1) clone with regex delimiters and parallel processing.",
+  "improvement": "Multi-file, regex splits, parallel; faster than GNU cut in author benchmarks.",
+  "hn": [
+   27794188
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "sstadick/hck",
+  "stars": 746,
+  "forks": 19,
+  "archived": false,
+  "license": "Unlicense",
+  "language": "Rust",
+  "pushed_at": "2026-06-15",
+  "repo_topics": [
+   "command-line",
+   "rust",
+   "text-processing"
+  ],
+  "repo_description": "A sharp cut(1) clone.",
+  "hn_title": "Show HN: Hck – a fast and flexible cut-like tool",
+  "hn_points": 151,
+  "hn_date": "2021-07-10",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "dog",
+  "name": "dog",
+  "repo": "https://github.com/ogham/dog",
+  "replaces": "dig",
+  "category": "Networking & security",
+  "description": "Command-line DNS client with readable coloured output.",
+  "improvement": "Readable output, JSON, DNS-over-TLS/HTTPS; no perf claim.",
+  "hn": [
+   25033056
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "ogham/dog",
+  "stars": 6695,
+  "forks": 218,
+  "archived": false,
+  "license": "EUPL-1.2",
+  "language": "Rust",
+  "pushed_at": "2024-05-29",
+  "repo_topics": [
+   "client",
+   "command-line",
+   "dns",
+   "rust"
+  ],
+  "repo_description": "A command-line DNS client.",
+  "hn_title": "Dog – A command-line DNS client written in Rust",
+  "hn_points": 255,
+  "hn_date": "2020-11-09",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "dua",
+  "name": "dua",
+  "repo": "https://github.com/Byron/dua-cli",
+  "replaces": "du",
+  "category": "CLI & Unix utilities",
+  "description": "View disk space usage and delete unwanted data, fast.",
+  "improvement": "Parallel traversal and interactive deletion; author benchmarks faster than du.",
+  "hn": [
+   33897369
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "Byron/dua-cli",
+  "stars": 6586,
+  "forks": 201,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-14",
+  "repo_topics": [
+   "cleaner",
+   "disk",
+   "disk-space",
+   "disk-space-analyzer",
+   "disk-usage",
+   "disk-usage-analyzer",
+   "efficient",
+   "fast",
+   "free-disk-space",
+   "space-use",
+   "terminal-based"
+  ],
+  "repo_description": "View disk space usage and delete unwanted data, fast.",
+  "hn_title": "Dua-CLI: View disk space usage and delete unwanted data, fast",
+  "hn_points": 2,
+  "hn_date": "2022-12-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "dust",
+  "name": "dust",
+  "repo": "https://github.com/bootandy/dust",
+  "replaces": "du",
+  "category": "CLI & Unix utilities",
+  "description": "Intuitive du alternative with a tree view.",
+  "improvement": "Parallel traversal, tree output; faster than du in author benchmarks.",
+  "hn": [
+   16830009
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "bootandy/dust",
+  "stars": 12838,
+  "forks": 339,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-11-25",
+  "repo_topics": [],
+  "repo_description": "A more intuitive version of du in rust",
+  "hn_title": "Show HN: Dust: A more intuitive version of du in rust",
+  "hn_points": 3,
+  "hn_date": "2018-04-13",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "skim",
+  "name": "skim",
+  "repo": "https://github.com/skim-rs/skim",
+  "replaces": "fzf",
+  "category": "CLI & Unix utilities",
+  "description": "Fuzzy finder in Rust (fzf's command-line surface).",
+  "improvement": "Rust reimplementation of fzf with an fzf-compatible interface; no verified perf gain.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "skim-rs/skim",
+  "stars": 7038,
+  "forks": 264,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "fuzzyfinder",
+   "rust",
+   "skim"
+  ],
+  "repo_description": "Fuzzy Finder in rust!",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "hexyl",
+  "name": "hexyl",
+  "repo": "https://github.com/sharkdp/hexyl",
+  "replaces": "hexdump / xxd",
+  "category": "CLI & Unix utilities",
+  "description": "Command-line hex viewer with coloured, human-friendly output.",
+  "improvement": "Colour-coded bytes, binary/UTF-8 hints; UX over raw hexdump.",
+  "hn": [
+   18865264
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "sharkdp/hexyl",
+  "stars": 10411,
+  "forks": 410,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-04-30",
+  "repo_topics": [
+   "binary-data",
+   "command-line",
+   "hexadecimal",
+   "rust",
+   "tool"
+  ],
+  "repo_description": "A command-line hex viewer",
+  "hn_title": "Hexyl: A command-line hex viewer",
+  "hn_points": 456,
+  "hn_date": "2019-01-09",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "xh",
+  "name": "xh",
+  "repo": "https://github.com/ducaale/xh",
+  "replaces": "httpie",
+  "category": "Networking & security",
+  "description": "Friendly and fast HTTP request CLI, syntax-compatible with httpie.",
+  "improvement": "Same httpie syntax with a native binary: faster startup and less memory than Python httpie (author claims).",
+  "hn": [
+   34385443
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "ducaale/xh",
+  "stars": 8315,
+  "forks": 168,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-06",
+  "repo_topics": [
+   "api-testing",
+   "cli",
+   "developer-tools",
+   "http-client",
+   "rust",
+   "terminal"
+  ],
+  "repo_description": "Friendly and fast tool for sending HTTP requests",
+  "hn_title": "xh: Friendly and fast tool for sending HTTP requests",
+  "hn_points": 7,
+  "hn_date": "2023-01-15",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "lsd",
+  "name": "lsd",
+  "repo": "https://github.com/lsd-rs/lsd",
+  "replaces": "ls",
+  "category": "CLI & Unix utilities",
+  "description": "ls with colours, icons and extra detail.",
+  "improvement": "Feature-rich ls; no speed claim.",
+  "hn": [
+   37693130
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "lsd-rs/lsd",
+  "stars": 16400,
+  "forks": 565,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "color",
+   "hacktoberfest",
+   "icons",
+   "ls",
+   "nerd-fonts",
+   "rust"
+  ],
+  "repo_description": "The next gen ls command",
+  "hn_title": "LSD (LSDeluxe)",
+  "hn_points": 2,
+  "hn_date": "2023-09-29",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "fnm",
+  "name": "fnm",
+  "repo": "https://github.com/Schniz/fnm",
+  "replaces": "nvm",
+  "category": "Dev tooling & VCS",
+  "description": "Fast Node.js version manager in Rust.",
+  "improvement": "Single binary, cross-shell, faster than nvm (author claims).",
+  "hn": [
+   18986824
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "Schniz/fnm",
+  "stars": 27656,
+  "forks": 685,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-07",
+  "repo_topics": [
+   "hacktoberfest",
+   "javascript",
+   "nodejs",
+   "nvm",
+   "reasonml",
+   "version"
+  ],
+  "repo_description": "🚀 Fast and simple Node.js version manager, built in Rust",
+  "hn_title": "Show HN: Fnm – Fast and simple Node.js version manager built in ReasonML",
+  "hn_points": 87,
+  "hn_date": "2019-01-24",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "mise",
+  "name": "mise",
+  "repo": "https://github.com/jdx/mise",
+  "replaces": "nvm / asdf",
+  "category": "Dev tooling & VCS",
+  "description": "Dev tool version manager, env var manager and task runner (asdf-compatible).",
+  "improvement": "One binary manages many toolchains; faster than asdf (author claims).",
+  "hn": [
+   42347917
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "jdx/mise",
+  "stars": 37139,
+  "forks": 1576,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [],
+  "repo_description": "dev tools, env vars, task runner",
+  "hn_title": "Mise: Dev tools, env vars, task runner",
+  "hn_points": 454,
+  "hn_date": "2024-12-07",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "broot",
+  "name": "broot",
+  "repo": "https://github.com/Canop/broot",
+  "replaces": "Midnight Commander / tree",
+  "category": "CLI & Unix utilities",
+  "description": "Directory navigator with fuzzy search and a tree view.",
+  "improvement": "Fast tree navigation, git-aware, shell integration; UX not a rewrite.",
+  "hn": [
+   23003365
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "Canop/broot",
+  "stars": 13281,
+  "forks": 340,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_topics": [
+   "balanced-bfs-descent",
+   "command-line",
+   "command-line-tool",
+   "fuzzy-search",
+   "rust",
+   "tree"
+  ],
+  "repo_description": "A new way to see and navigate directory trees",
+  "hn_title": "Broot: A new way to see and navigate directory trees",
+  "hn_points": 3,
+  "hn_date": "2020-04-28",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "procs",
+  "name": "procs",
+  "repo": "https://github.com/dalance/procs",
+  "replaces": "ps",
+  "category": "CLI & Unix utilities",
+  "description": "Modern ps replacement with colour, tree view and TCP/port info.",
+  "improvement": "Richer default output and configurable columns; no verified speed benchmark.",
+  "hn": [
+   19778827
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust",
+   "github-search"
+  ],
+  "full_name": "dalance/procs",
+  "stars": 6326,
+  "forks": 246,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_topics": [
+   "cli",
+   "process",
+   "rust"
+  ],
+  "repo_description": "A modern replacement for ps written in Rust",
+  "hn_title": "Procs: Modern replacement for ps written by Rust",
+  "hn_points": 2,
+  "hn_date": "2019-04-29",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "frum",
+  "name": "frum",
+  "repo": "https://github.com/TaKO8Ki/frum",
+  "replaces": "rbenv",
+  "category": "Dev tooling & VCS",
+  "description": "Little, fast Ruby version manager in Rust.",
+  "improvement": "Single binary; faster than rbenv/rvm (author).",
+  "hn": [
+   27232152
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "TaKO8Ki/frum",
+  "stars": 654,
+  "forks": 14,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2022-05-13",
+  "repo_topics": [
+   "farm",
+   "rbenv",
+   "ruby",
+   "rust",
+   "version-manager"
+  ],
+  "repo_description": "A little bit fast and modern Ruby version manager written in Rust",
+  "hn_title": "Frum – Fast and modern Ruby version manager written in Rust",
+  "hn_points": 68,
+  "hn_date": "2021-05-21",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rnr",
+  "name": "rnr",
+  "repo": "https://github.com/ismaelgv/rnr",
+  "replaces": "rename",
+  "category": "CLI & Unix utilities",
+  "description": "Batch rename files and directories with regex and dry-run.",
+  "improvement": "Regex + dry-run preview; no perf claim.",
+  "hn": [
+   35393239
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "ismaelgv/rnr",
+  "stars": 606,
+  "forks": 22,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-10-05",
+  "repo_topics": [
+   "rename-files",
+   "rust"
+  ],
+  "repo_description": "A command-line tool to batch rename files and directories",
+  "hn_title": "RnR: CLI tool to batch rename files and directories",
+  "hn_points": 2,
+  "hn_date": "2023-04-01",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rip",
+  "name": "rip",
+  "repo": "https://github.com/nivekuil/rip",
+  "replaces": "rm",
+  "category": "CLI & Unix utilities",
+  "description": "Safe and ergonomic rm alternative that moves files to a trash folder.",
+  "improvement": "Deletion is recoverable (trash instead of unlink); no perf claim.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "nivekuil/rip",
+  "stars": 1740,
+  "forks": 73,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2024-04-08",
+  "repo_topics": [
+   "trash"
+  ],
+  "repo_description": " A safe and ergonomic alternative to rm",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "sad",
+  "name": "sad",
+  "repo": "https://github.com/ms-jpq/sad",
+  "replaces": "sed",
+  "category": "CLI & Unix utilities",
+  "description": "Search and replace CLI with interactive diff preview.",
+  "improvement": "Shows a diff before applying; no perf claim.",
+  "hn": [
+   23372740
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "ms-jpq/sad",
+  "stars": 2063,
+  "forks": 32,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-06",
+  "repo_topics": [
+   "cli",
+   "command-line",
+   "diff",
+   "editing",
+   "fzf",
+   "rust",
+   "sed",
+   "terminal",
+   "tui"
+  ],
+  "repo_description": "CLI search and replace | Space Age seD",
+  "hn_title": "Show HN: `fzf` * `sed` – preview, edit, batch process",
+  "hn_points": 5,
+  "hn_date": "2020-06-01",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "sd",
+  "name": "sd",
+  "repo": "https://github.com/chmln/sd",
+  "replaces": "sed",
+  "category": "CLI & Unix utilities",
+  "description": "Intuitive find-and-replace CLI.",
+  "improvement": "Simpler regex syntax, literal mode, faster startup; no verified benchmark.",
+  "hn": [
+   45099112
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "chmln/sd",
+  "stars": 7536,
+  "forks": 187,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-02-25",
+  "repo_topics": [
+   "cli",
+   "command-line",
+   "regex",
+   "rust",
+   "terminal",
+   "text-processing"
+  ],
+  "repo_description": "Intuitive find & replace CLI (sed alternative)",
+  "hn_title": "Intuitive find and replace CLI (sed alternative)",
+  "hn_points": 58,
+  "hn_date": "2025-09-02",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "stringsext",
+  "name": "stringsext",
+  "repo": "https://github.com/getreu/stringsext",
+  "replaces": "strings",
+  "category": "CLI & Unix utilities",
+  "description": "Find multi-byte-encoded strings in binary data.",
+  "improvement": "Unicode/multi-encoding aware; more precise than strings.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "getreu/stringsext",
+  "stars": 133,
+  "forks": 9,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-06-24",
+  "repo_topics": [
+   "forensics",
+   "rust",
+   "string-search",
+   "unicode"
+  ],
+  "repo_description": "Find multi-byte-encoded strings in binary data (Gitlab mirror).",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "please",
+  "name": "please",
+  "repo": "https://gitlab.com/edneville/please",
+  "replaces": "sudo",
+  "category": "Systems & containers",
+  "description": "sudo-like privilege escalation tool with regex rules.",
+  "improvement": "Fine-grained regex rule matching and audit logging; a different design, not memory-safety rewrite of sudo.",
+  "hn": [
+   36444763
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "hn_title": "Please, sudo like program with regex support written in Rust",
+  "hn_points": 3,
+  "hn_date": "2023-06-23",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "systeroid",
+  "name": "systeroid",
+  "repo": "https://github.com/orhun/systeroid",
+  "replaces": "sysctl",
+  "category": "CLI & Unix utilities",
+  "description": "More powerful sysctl alternative with a terminal UI and docs search.",
+  "improvement": "Search kernel parameter documentation, tree view; UX over sysctl.",
+  "hn": [
+   31050908
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "orhun/systeroid",
+  "stars": 1478,
+  "forks": 29,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-07-30",
+  "repo_topics": [
+   "hacktoberfest",
+   "kernel-parameters",
+   "linux",
+   "linux-kernel",
+   "linux-tools",
+   "procfs",
+   "rust",
+   "sysctl",
+   "sysctl-variables",
+   "tui"
+  ],
+  "repo_description": "A more powerful alternative to sysctl(8) with a terminal user interface 🐧",
+  "hn_title": "Systeroid: A more powerful alternative to sysctl(8) written in Rust",
+  "hn_points": 6,
+  "hn_date": "2022-04-16",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "hyperfine",
+  "name": "hyperfine",
+  "repo": "https://github.com/sharkdp/hyperfine",
+  "replaces": "time",
+  "category": "CLI & Unix utilities",
+  "description": "Command-line benchmarking tool with statistical analysis.",
+  "improvement": "Warmups, parameter sweeps, statistical summary, JSON/CSV export; more rigorous than time.",
+  "hn": [
+   42177462
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "sharkdp/hyperfine",
+  "stars": 29509,
+  "forks": 663,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-11-01",
+  "repo_topics": [
+   "benchmark",
+   "cli",
+   "command-line",
+   "rust",
+   "terminal",
+   "tool"
+  ],
+  "repo_description": "A command-line benchmarking tool",
+  "hn_title": "Hyperfine: A command-line benchmarking tool",
+  "hn_points": 230,
+  "hn_date": "2024-11-19",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "intelli-shell",
+  "name": "intelli-shell",
+  "repo": "https://github.com/lasantosr/intelli-shell",
+  "replaces": "tldr / shell cheatsheets",
+  "category": "CLI & Unix utilities",
+  "description": "IntelliSense-like command search and saved commands for the shell.",
+  "improvement": "Interactive cheatsheet/bookmark search; UX alternative.",
+  "hn": [
+   35858790
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "lasantosr/intelli-shell",
+  "stars": 1319,
+  "forks": 23,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-11",
+  "repo_topics": [
+   "autocomplete",
+   "bash",
+   "bookmark",
+   "cli",
+   "command-line",
+   "fish",
+   "productivity",
+   "rust",
+   "rust-lang",
+   "terminal",
+   "tool",
+   "zsh"
+  ],
+  "repo_description": "Like IntelliSense, but for shells",
+  "hn_title": "Intelli-shell – A CLI bookmark storage that makes your life easier",
+  "hn_points": 4,
+  "hn_date": "2023-05-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "navi",
+  "name": "navi",
+  "repo": "https://github.com/denisidoro/navi",
+  "replaces": "tldr / cheatsheets",
+  "category": "CLI & Unix utilities",
+  "description": "Interactive cheatsheet tool for the command line.",
+  "improvement": "fzf-powered cheatsheets with shell widgets; UX alternative.",
+  "hn": [
+   21032136
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "denisidoro/navi",
+  "stars": 17938,
+  "forks": 588,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-10-16",
+  "repo_topics": [
+   "bash",
+   "cheatsheets",
+   "cli",
+   "command-line",
+   "rust",
+   "shell",
+   "snippet",
+   "snippets",
+   "terminal"
+  ],
+  "repo_description": "An interactive cheatsheet tool for the command-line",
+  "hn_title": "An interactive cheatsheet tool for the command-line",
+  "hn_points": 268,
+  "hn_date": "2019-09-21",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "tealdeer",
+  "name": "tealdeer",
+  "repo": "https://github.com/tealdeer-rs/tealdeer",
+  "replaces": "tldr",
+  "category": "CLI & Unix utilities",
+  "description": "Very fast tldr client written in Rust.",
+  "improvement": "Fast cached tldr pages in a single binary; faster startup than script-based clients (author).",
+  "hn": [
+   16367849
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "tealdeer-rs/tealdeer",
+  "stars": 6732,
+  "forks": 175,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-05",
+  "repo_topics": [
+   "hacktoberfest",
+   "rust",
+   "tldr"
+  ],
+  "repo_description": "A very fast implementation of tldr in Rust.",
+  "hn_title": "Tealdeer: A fast tldr.sh client in Rust",
+  "hn_points": 3,
+  "hn_date": "2018-02-13",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "bottom",
+  "name": "bottom",
+  "repo": "https://github.com/ClementTsang/bottom",
+  "replaces": "top / htop",
+  "category": "CLI & Unix utilities",
+  "description": "Cross-platform graphical process/system monitor with charts.",
+  "improvement": "Charts, custom widgets, disk/network/temperature panels; no verified benchmark.",
+  "hn": [
+   38250372
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "ClementTsang/bottom",
+  "stars": 14422,
+  "forks": 414,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "bottom",
+   "btm",
+   "cli",
+   "cross-platform",
+   "monitoring",
+   "rust",
+   "terminal",
+   "top",
+   "tui"
+  ],
+  "repo_description": "Yet another cross-platform graphical process/system monitor.",
+  "hn_title": "Bottom: Yet another cross-platform graphical process/system monitor",
+  "hn_points": 9,
+  "hn_date": "2023-11-13",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "zenith",
+  "name": "zenith",
+  "repo": "https://github.com/bvaisvil/zenith",
+  "replaces": "top",
+  "category": "CLI & Unix utilities",
+  "description": "Terminal system monitor with zoomable historical charts.",
+  "improvement": "Zoomable history charts; no benchmark.",
+  "hn": [
+   40441126
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "bvaisvil/zenith",
+  "stars": 3081,
+  "forks": 87,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-10-01",
+  "repo_topics": [
+   "cpu",
+   "disk",
+   "linux",
+   "macos",
+   "process-monitor",
+   "terminal-application",
+   "tui",
+   "zenith"
+  ],
+  "repo_description": "Zenith - sort of like top or htop but with zoom-able charts, CPU, GPU, network, and disk usage",
+  "hn_title": "Zenith: Like top/htop with zoomable charts of CPU, GPU, network and disk usage",
+  "hn_points": 10,
+  "hn_date": "2024-05-22",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "huniq",
+  "name": "huniq",
+  "repo": "https://github.com/koraa/huniq",
+  "replaces": "uniq / sort -u",
+  "category": "CLI & Unix utilities",
+  "description": "Filter duplicate lines on the command line with low memory.",
+  "improvement": "Constant-memory streaming deduplication (author).",
+  "hn": [
+   22073632
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "koraa/huniq",
+  "stars": 266,
+  "forks": 12,
+  "archived": false,
+  "license": "",
+  "language": "Rust",
+  "pushed_at": "2024-01-26",
+  "repo_topics": [
+   "cli",
+   "rust",
+   "tools"
+  ],
+  "repo_description": "Filter out duplicates on the command line. Replacement for `sort | uniq` optimized for speed (10x faster) when sorting is not needed.",
+  "hn_title": "Huniq2 – Filter/count duplicates in the shell. 10x faster than `sort|uniq`",
+  "hn_points": 2,
+  "hn_date": "2020-01-17",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rargs",
+  "name": "rargs",
+  "repo": "https://github.com/lotabout/rargs",
+  "replaces": "xargs",
+  "category": "CLI & Unix utilities",
+  "description": "xargs + awk with pattern-matching support.",
+  "improvement": "Structured pattern matching and grouped output; UX over xargs.",
+  "hn": [
+   40763058
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "lotabout/rargs",
+  "stars": 574,
+  "forks": 21,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2023-07-30",
+  "repo_topics": [],
+  "repo_description": "xargs + awk with pattern matching support. `ls *.bak | rargs -p '(.*)\\.bak' mv {0} {1}`",
+  "hn_title": "Rargs – Xargs alternative with Awk pattern matching support",
+  "hn_points": 3,
+  "hn_date": "2024-06-23",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "paru",
+  "name": "paru",
+  "repo": "https://github.com/Morganamilo/paru",
+  "replaces": "yay / AUR helpers",
+  "category": "Dev tooling & VCS",
+  "description": "Feature-packed AUR helper for Arch Linux.",
+  "improvement": "Faster AUR installs/builds and more features than yay; no verified benchmark.",
+  "hn": [
+   31249914
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "Morganamilo/paru",
+  "stars": 9177,
+  "forks": 340,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-08",
+  "repo_topics": [
+   "arch",
+   "archlinux",
+   "aur-helper",
+   "hacktoberfest",
+   "pacman",
+   "paru",
+   "pkgbuild",
+   "yaourt",
+   "yay"
+  ],
+  "repo_description": "Feature packed AUR helper",
+  "hn_title": "Paru – Feature packed aur helper",
+  "hn_points": 1,
+  "hn_date": "2022-05-03",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "wezterm",
+  "name": "WezTerm",
+  "repo": "https://github.com/wezterm/wezterm",
+  "replaces": "terminal emulators / multiplexers",
+  "category": "Shells, terminals & editors",
+  "description": "GPU-accelerated cross-platform terminal emulator and multiplexer.",
+  "improvement": "GPU rendering, built-in multiplexing, Lua config; no verified speed claim.",
+  "hn": [
+   48490381
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "wezterm/wezterm",
+  "stars": 29911,
+  "forks": 2007,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_topics": [
+   "rust",
+   "serial",
+   "serial-port",
+   "terminal",
+   "terminal-emulator",
+   "terminal-emulators"
+  ],
+  "repo_description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
+  "hn_title": "Wez Furlong returns to WezTerm maintenance",
+  "hn_points": 5,
+  "hn_date": "2026-06-11",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "amp",
+  "name": "Amp",
+  "repo": "https://github.com/jmacdonald/amp",
+  "replaces": "Vim",
+  "category": "Shells, terminals & editors",
+  "description": "Modal text editor for the terminal.",
+  "improvement": "Vim-like modal editing with a modern Rust core; no benchmark.",
+  "hn": [
+   33453484
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "jmacdonald/amp",
+  "stars": 4147,
+  "forks": 110,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-05",
+  "repo_topics": [
+   "rust",
+   "terminal",
+   "text-editor",
+   "vim"
+  ],
+  "repo_description": "A complete text editor for your terminal.",
+  "hn_title": "Amp: A text editor for your terminal",
+  "hn_points": 4,
+  "hn_date": "2022-11-03",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "fastmod",
+  "name": "fastmod",
+  "repo": "https://github.com/facebookincubator/fastmod",
+  "replaces": "codemod",
+  "category": "Dev tooling & VCS",
+  "description": "Fast partial replacement for the codemod tool: interactive regex refactoring.",
+  "improvement": "Faster than codemod with an interactive accept/skip flow; no benchmark.",
+  "hn": [
+   16880984
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "facebookincubator/fastmod",
+  "stars": 1941,
+  "forks": 59,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-11",
+  "repo_topics": [
+   "cli",
+   "command-line",
+   "command-line-tool",
+   "find-and-replace",
+   "replace",
+   "rust"
+  ],
+  "repo_description": "Fast, interactive search-and-replace in the terminal with regex support. A partial successor to codemod for large-scale codebase refactors.",
+  "hn_title": "fastmod: A fast partial replacement for the codemod tool",
+  "hn_points": 6,
+  "hn_date": "2018-04-20",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "jql",
+  "name": "jql",
+  "repo": "https://github.com/yamafaktory/jql",
+  "replaces": "jq",
+  "category": "CLI & Unix utilities",
+  "description": "JSON query language CLI tool in Rust.",
+  "improvement": "Grapheme-aware and terse syntax; no verified perf claim.",
+  "hn": [
+   18604168
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "yamafaktory/jql",
+  "stars": 1695,
+  "forks": 34,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-08",
+  "repo_topics": [
+   "cargo",
+   "cli",
+   "devops-tools",
+   "json",
+   "rust",
+   "rustlang",
+   "tool",
+   "tools",
+   "utility"
+  ],
+  "repo_description": "A JSON Query Language CLI tool",
+  "hn_title": "Show HN: Jql – A JSON Query Language CLI Tool Written in Rust",
+  "hn_points": 9,
+  "hn_date": "2018-12-05",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "gitui",
+  "name": "gitui",
+  "repo": "https://github.com/gitui-org/gitui",
+  "replaces": "lazygit",
+  "category": "Dev tooling & VCS",
+  "description": "Blazing-fast terminal UI for Git.",
+  "improvement": "Fast async TUI; no benchmark.",
+  "hn": [
+   38905019
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "gitui-org/gitui",
+  "stars": 22722,
+  "forks": 812,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-10-06",
+  "repo_topics": [
+   "async",
+   "bash",
+   "command-line-interface",
+   "command-line-tool",
+   "git",
+   "hacktoberfest",
+   "rust",
+   "terminal",
+   "tui"
+  ],
+  "repo_description": "Blazing 💥 fast terminal-ui for git written in rust 🦀",
+  "hn_title": "GitUI",
+  "hn_points": 405,
+  "hn_date": "2024-01-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "furtherance",
+  "name": "Furtherance",
+  "repo": "https://github.com/unobserved-io/Furtherance",
+  "replaces": "Toggl Track",
+  "category": "Desktop apps",
+  "description": "Time-tracking desktop app written in Rust.",
+  "improvement": "Local/offline app with no subscription; no benchmark.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "unobserved-io/Furtherance",
+  "stars": 399,
+  "forks": 32,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-09-29",
+  "repo_topics": [],
+  "repo_description": "Track your time without being tracked",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "lemmy",
+  "name": "Lemmy",
+  "repo": "https://github.com/LemmyNet/lemmy",
+  "replaces": "Reddit",
+  "category": "Web & cloud",
+  "description": "Federated link aggregator and discussion platform (ActivityPub).",
+  "improvement": "Self-hosted, federated alternative to Reddit; built in Rust, not a code rewrite of Reddit.",
+  "hn": [
+   31712332
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "LemmyNet/lemmy",
+  "stars": 14718,
+  "forks": 983,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "activitypub",
+   "chat",
+   "fediverse",
+   "lemmy",
+   "link-aggregator",
+   "reddit",
+   "rust"
+  ],
+  "repo_description": "🐀 A decentralised discussion platform for communities.",
+  "hn_title": "Open Source federated link aggregator in rust",
+  "hn_points": 106,
+  "hn_date": "2022-06-12",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "deno-lint",
+  "name": "deno_lint",
+  "repo": "https://github.com/denoland/deno_lint",
+  "replaces": "ESLint",
+  "category": "Dev tooling & VCS",
+  "description": "Blazing-fast linter for JavaScript and TypeScript in Rust.",
+  "improvement": "Rust-based speed and Deno integration; no benchmark quoted here.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "denoland/deno_lint",
+  "stars": 1583,
+  "forks": 192,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-09-25",
+  "repo_topics": [
+   "deno",
+   "javascript",
+   "linters",
+   "typescript"
+  ],
+  "repo_description": "Blazing fast linter for JavaScript and TypeScript written in Rust",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "shellharden",
+  "name": "Shellharden",
+  "repo": "https://github.com/anordal/shellharden",
+  "replaces": "ShellCheck (corrective)",
+  "category": "Dev tooling & VCS",
+  "description": "Corrective bash syntax highlighter that rewrites unsafe constructs.",
+  "improvement": "Auto-rewrites quoting/unsafe bash rather than only warning; not a drop-in linter replacement.",
+  "hn": [
+   17057596
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "anordal/shellharden",
+  "stars": 4810,
+  "forks": 130,
+  "archived": false,
+  "license": "MPL-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-02",
+  "repo_topics": [
+   "lint",
+   "policy",
+   "syntax-highlighter"
+  ],
+  "repo_description": "The corrective bash syntax highlighter",
+  "hn_title": "Safe ways to do things in bash",
+  "hn_points": 892,
+  "hn_date": "2018-05-13",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "deno",
+  "name": "Deno",
+  "repo": "https://github.com/denoland/deno",
+  "replaces": "Node.js",
+  "category": "Languages & runtimes",
+  "description": "Modern JavaScript/TypeScript runtime in Rust (V8 engine).",
+  "improvement": "Secure-by-default permissions, single binary, native TS; no verified benchmark vs Node.",
+  "hn": [
+   25366484
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "denoland/deno",
+  "stars": 109142,
+  "forks": 6637,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_topics": [
+   "deno",
+   "javascript",
+   "rust",
+   "typescript"
+  ],
+  "repo_description": "A modern runtime for JavaScript and TypeScript.",
+  "hn_title": "Deno 1.6 supports compiling TypeScript to a single executable",
+  "hn_points": 657,
+  "hn_date": "2020-12-10",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "mrml",
+  "name": "mrml",
+  "repo": "https://github.com/jdrouet/mrml",
+  "replaces": "mjml",
+  "category": "Dev tooling & VCS",
+  "description": "Fast reimplementation of MJML email templating in Rust.",
+  "improvement": "Project claims ~200x faster than mjml.",
+  "hn": [
+   39821389
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "jdrouet/mrml",
+  "stars": 522,
+  "forks": 44,
+  "archived": false,
+  "license": "MIT",
+  "language": "HTML",
+  "pushed_at": "2026-12-14",
+  "repo_topics": [
+   "email",
+   "hacktoberfest",
+   "mjml",
+   "rust"
+  ],
+  "repo_description": "Implementation of mjml in rust",
+  "hn_title": "Rust Rewrite of MJML Responsive Email Framework",
+  "hn_points": 8,
+  "hn_date": "2024-03-26",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rocketmq-rust",
+  "name": "rocketmq-rust",
+  "repo": "https://github.com/mxsm/rocketmq-rust",
+  "replaces": "Apache RocketMQ",
+  "category": "Web & cloud",
+  "description": "Rust implementation of Apache RocketMQ messaging.",
+  "improvement": "Memory-safe, no JVM; work in progress.",
+  "hn": [],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "mxsm/rocketmq-rust",
+  "stars": 1574,
+  "forks": 395,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "ai-sre",
+   "cloud-native",
+   "mcp",
+   "mcp-server",
+   "mcp-tools",
+   "messaging",
+   "rocketmq",
+   "rocketmq-rust",
+   "rocketmq-rust-client",
+   "rocketmq-rust-sdk",
+   "rust",
+   "tauri"
+  ],
+  "repo_description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI Agent, MCP, and AI-SRE capabilities.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "tantivy",
+  "name": "Tantivy",
+  "repo": "https://github.com/quickwit-oss/tantivy",
+  "replaces": "Apache Lucene",
+  "category": "Databases & data infra",
+  "description": "Full-text search engine library inspired by Apache Lucene.",
+  "improvement": "Fast Rust search library (foundation of Quickwit); no direct benchmark quoted.",
+  "hn": [
+   40492834
+  ],
+  "sources": [
+   "awesome-alternatives-in-rust"
+  ],
+  "full_name": "quickwit-oss/tantivy",
+  "stars": 16594,
+  "forks": 1090,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "rust",
+   "search-engine"
+  ],
+  "repo_description": "Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust",
+  "hn_title": "Tantivy – full-text search engine library inspired by Apache Lucene",
+  "hn_points": 333,
+  "hn_date": "2024-05-28",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "openlogi",
+  "name": "OpenLogi",
+  "repo": "https://github.com/AprilNEA/OpenLogi",
+  "replaces": "Logitech Options+",
+  "category": "Desktop apps",
+  "description": "Native, local-first alternative to Logitech Options+ for Logitech mice/keyboards.",
+  "improvement": "No Electron/account stack, local-first device configuration; README warns it is under active development and not stable.",
+  "hn": [
+   49355606
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "AprilNEA/OpenLogi",
+  "stars": 27173,
+  "forks": 1097,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "dpi",
+   "gpui",
+   "hid",
+   "hidpp",
+   "local-first",
+   "logitech",
+   "logitech-mouse",
+   "logitech-options",
+   "mouse-remapping",
+   "mx-master",
+   "privacy",
+   "rust",
+   "smartshift"
+  ],
+  "repo_description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+  "hn_title": "OpenLogi",
+  "hn_points": 1635,
+  "hn_date": "2026-08-19",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rathole",
+  "name": "rathole",
+  "repo": "https://github.com/rathole-org/rathole",
+  "replaces": "frp / ngrok",
+  "category": "Networking & security",
+  "description": "Lightweight reverse proxy for NAT traversal (self-hosted tunnels).",
+  "improvement": "README benchmark: higher throughput than frp and more stable with many connections; much lower memory; binary can be as small as ~500 KiB.",
+  "hn": [
+   39638068
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "rathole-org/rathole",
+  "stars": 14563,
+  "forks": 863,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-08-23",
+  "repo_topics": [
+   "firewall",
+   "frp",
+   "http",
+   "nat",
+   "network",
+   "ngrok",
+   "noise",
+   "noise-protocol",
+   "proxy",
+   "rust",
+   "tunnel"
+  ],
+  "repo_description": "A lightweight and high-performance reverse proxy for NAT traversal, written in Rust. An alternative to frp and ngrok.",
+  "hn_title": "Rathole – A lightweight reverse proxy in Rust like frp and ngrok",
+  "hn_points": 22,
+  "hn_date": "2024-03-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "ironrdp",
+  "name": "IronRDP",
+  "repo": "https://github.com/Devolutions/IronRDP",
+  "replaces": "Microsoft RDP clients/servers",
+  "category": "Networking & security",
+  "description": "Modular Rust implementation of the Microsoft Remote Desktop Protocol, focused on security.",
+  "improvement": "Memory-safe RDP crates (PDU codecs, session state machines, virtual channels) instead of C implementations; no benchmark.",
+  "hn": [
+   43436894
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "Devolutions/IronRDP",
+  "stars": 3410,
+  "forks": 398,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "rdp",
+   "rust"
+  ],
+  "repo_description": "Rust implementation of the Microsoft Remote Desktop Protocol (RDP)",
+  "hn_title": "IronRDP: a Rust implementation of Microsoft's RDP protocol",
+  "hn_points": 545,
+  "hn_date": "2025-03-21",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rquickshare",
+  "name": "rquickshare",
+  "repo": "https://github.com/Martichou/rquickshare",
+  "replaces": "Google Quick Share / Nearby Share",
+  "category": "Desktop apps",
+  "description": "NearbyShare/QuickShare implementation in Rust for Linux and macOS.",
+  "improvement": "Brings Android's Quick Share to Linux/macOS as a native app; no benchmark.",
+  "hn": [
+   39660518
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "Martichou/rquickshare",
+  "stars": 3688,
+  "forks": 160,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-05-01",
+  "repo_topics": [
+   "android",
+   "linux",
+   "macos",
+   "nearbyshare",
+   "quickshare",
+   "rust"
+  ],
+  "repo_description": "Rust implementation of NearbyShare/QuickShare from Android for Linux and macOS.",
+  "hn_title": "RQuickShare – Implementation of Android QuickShare for Linux",
+  "hn_points": 1,
+  "hn_date": "2024-03-10",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "yara-x",
+  "name": "YARA-X",
+  "repo": "https://github.com/VirusTotal/yara-x",
+  "replaces": "YARA",
+  "category": "Networking & security",
+  "description": "Rust reincarnation of YARA, the pattern-matching tool for malware researchers.",
+  "improvement": "README: intended to be faster, safer (memory safe, no crashes on untrusted rules) and more user-friendly than YARA; same rule language.",
+  "hn": [
+   40397737
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "VirusTotal/yara-x",
+  "stars": 1424,
+  "forks": 181,
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [],
+  "repo_description": "A rewrite of YARA in Rust.",
+  "hn_title": "YARA is dead, long live YARA-X",
+  "hn_points": 132,
+  "hn_date": "2024-05-18",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "ferrumc",
+  "name": "FerrumC",
+  "repo": "https://github.com/ferrumc-rs/ferrumc",
+  "replaces": "Minecraft Java server",
+  "category": "Media, graphics & games",
+  "description": "Minecraft server reimplementation in Rust.",
+  "improvement": "Hobby project; README warns it is not actively maintained and has a v2 rewrite branch.",
+  "hn": [
+   45401192
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "ferrumc-rs/ferrumc",
+  "stars": 2482,
+  "forks": 108,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-11-04",
+  "repo_topics": [
+   "async-rust",
+   "concurrency",
+   "cross-platform",
+   "game-development",
+   "game-engine",
+   "game-server",
+   "minecraft",
+   "minecraft-protocol",
+   "minecraft-server",
+   "modding",
+   "multiplayer",
+   "networking",
+   "open-source",
+   "packet-handler",
+   "performance",
+   "protocol-implementation",
+   "rust",
+   "server-framework",
+   "tokio"
+  ],
+  "repo_description": "A reimplementation of the minecraft server in rust.",
+  "hn_title": "FerrumC – Reimplementation of the Minecraft server in Rust",
+  "hn_points": 3,
+  "hn_date": "2025-09-28",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "woxi",
+  "name": "Woxi",
+  "repo": "https://github.com/ad-si/Woxi",
+  "replaces": "Wolfram Language / Mathematica",
+  "category": "Languages & runtimes",
+  "description": "Wolfram Language / Mathematica reimplementation in Rust (CLI and Jupyter).",
+  "improvement": "Experimental open-source reimplementation; not full Mathematica parity.",
+  "hn": [
+   47155526
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "ad-si/Woxi",
+  "stars": 1010,
+  "forks": 43,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "algebra",
+   "arithmetic",
+   "astronomy",
+   "calculus",
+   "cas",
+   "chemistry",
+   "engineering",
+   "geometry",
+   "math",
+   "mathematica",
+   "mathematics",
+   "notebook",
+   "physics",
+   "science",
+   "symbolic",
+   "symbolic-computation",
+   "visualization",
+   "wolfram",
+   "wolfram-alpha",
+   "wolfram-language"
+  ],
+  "repo_description": "Wolfram Language / Mathematica reimplementation in Rust (Wolfram oxidized)",
+  "hn_title": "Woxi: Wolfram Mathematica Reimplementation in Rust",
+  "hn_points": 350,
+  "hn_date": "2026-02-26",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "leveldb-rs",
+  "name": "leveldb-rs",
+  "repo": "https://github.com/dermesser/leveldb-rs",
+  "replaces": "LevelDB",
+  "category": "Databases & data infra",
+  "description": "Fully compatible LevelDB reimplementation in Rust (rusty-leveldb), no C++ bindings.",
+  "improvement": "Pure Rust and memory safe, same on-disk format/algorithms; no speed claim.",
+  "hn": [
+   27919129
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "dermesser/leveldb-rs",
+  "stars": 579,
+  "forks": 77,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-10-18",
+  "repo_topics": [
+   "keyvalue",
+   "keyvaluestore",
+   "leveldb",
+   "rust"
+  ],
+  "repo_description": "A reimplementation of LevelDB in Rust (no bindings).",
+  "hn_title": "LevelDB-rs: implementation of LevelDB in Rust",
+  "hn_points": 3,
+  "hn_date": "2021-07-22",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "frankensqlite",
+  "name": "FrankenSQLite",
+  "repo": "https://github.com/Dicklesworthstone/frankensqlite",
+  "replaces": "SQLite",
+  "category": "Databases & data infra",
+  "description": "Independent ground-up Rust reimplementation of SQLite with page-level MVCC concurrent writers.",
+  "improvement": "Targets SQLite's single-writer lock with MVCC concurrent writers; early-stage, no independent benchmark.",
+  "hn": [
+   47176209
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "Dicklesworthstone/frankensqlite",
+  "stars": 257,
+  "forks": 53,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "database",
+   "mvcc",
+   "raptorq",
+   "rust",
+   "sqlite"
+  ],
+  "repo_description": "Independent ground-up Rust reimplementation of SQLite with page-level MVCC concurrent writers (serializable snapshot isolation), compatible with standard SQLite files, and RaptorQ erasure-coded self-healing durability.",
+  "hn_title": "Frankensqlite a Rust reimplementation of SQLite with concurrent writers",
+  "hn_points": 57,
+  "hn_date": "2026-02-27",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "notecraft",
+  "name": "NoteCraft",
+  "repo": "https://github.com/AlienTechSoftware/notecraft",
+  "replaces": "Notion",
+  "category": "Desktop apps",
+  "description": "Clean-room open-source note-taking and organization app (Notion reimplementation).",
+  "improvement": "Native open-source alternative; work in progress, no benchmark.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "AlienTechSoftware/notecraft",
+  "stars": 502,
+  "forks": 79,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "art",
+   "artcraft",
+   "html",
+   "local-first",
+   "markdown",
+   "note",
+   "note-taking",
+   "notebook",
+   "notecraft",
+   "notes",
+   "office",
+   "onenote",
+   "productivity",
+   "python",
+   "rust",
+   "vibecoding"
+  ],
+  "repo_description": "Note taking and organization; an open-source, clean-room reimplementation of Microsoft OneNote, rebuilt in pure Rust.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "honeydew",
+  "name": "Honeydew",
+  "repo": "https://github.com/daijro/honeydew",
+  "replaces": "FL Studio Mobile",
+  "category": "Media, graphics & games",
+  "description": "Open-source music studio modelled on FL Studio Mobile, written in Rust (desktop, web, Android).",
+  "improvement": "Opens .flm FL Studio Mobile projects; free/open source; no benchmark.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "daijro/honeydew",
+  "stars": 257,
+  "forks": 73,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-01",
+  "repo_topics": [],
+  "repo_description": "An open-source, clean-room reimplementation of FL Studio Mobile, rebuilt in pure Rust.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "photocraft",
+  "name": "PhotoCraft",
+  "repo": "https://github.com/storytold/photocraft",
+  "replaces": "Adobe Photoshop",
+  "category": "Media, graphics & games",
+  "description": "Clean-room photo editor in pure Rust: layers, masks, adjustment layers, brushes, vectors, PSD files.",
+  "improvement": "Native offline Rust editor, open source; feature parity still in progress, no independent benchmark.",
+  "hn": [
+   49981449
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "storytold/photocraft",
+  "stars": 84905,
+  "forks": 14742,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "art",
+   "image-editing",
+   "image-editing-software",
+   "image-editor",
+   "images",
+   "photo-editing",
+   "rust"
+  ],
+  "repo_description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+  "hn_title": "Adobe Creative Suite Cleanroom Port to Rust",
+  "hn_points": 144,
+  "hn_date": "2026-10-07",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "figcraft",
+  "name": "FigCraft",
+  "repo": "https://github.com/storytold/figcraft",
+  "replaces": "Figma",
+  "category": "Media, graphics & games",
+  "description": "Collaborative interface design and prototyping in pure Rust: frames, auto layout, components, variables, prototypes.",
+  "improvement": "Native app that works offline, open source; work in progress.",
+  "hn": [
+   50069000
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "storytold/figcraft",
+  "stars": 6090,
+  "forks": 2135,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "design",
+   "rust",
+   "tools"
+  ],
+  "repo_description": "FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust",
+  "hn_title": "Figcraft: An open-source, clean-room reimplementation of Figma",
+  "hn_points": 3,
+  "hn_date": "2026-10-13",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "wordcraft",
+  "name": "WordCraft",
+  "repo": "https://github.com/storytold/wordcraft",
+  "replaces": "Microsoft Word",
+  "category": "Desktop apps",
+  "description": "Clean-room word processor in pure Rust: ribbon, styles, tables, track changes, mail merge; reads/writes .docx.",
+  "improvement": "Native (and web) Rust app, offline and open source; work in progress.",
+  "hn": [
+   50050370
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "storytold/wordcraft",
+  "stars": 19417,
+  "forks": 5378,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [],
+  "repo_description": "WordCraft: an open-source, clean-room word processor in pure Rust",
+  "hn_title": "An open-source, clean-room reimplementation of Microsoft Word in pure Rust",
+  "hn_points": 101,
+  "hn_date": "2026-10-12",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "uutils-diffutils",
+  "name": "uutils diffutils",
+  "repo": "https://github.com/uutils/diffutils",
+  "replaces": "GNU diffutils (diff)",
+  "category": "CLI & Unix utilities",
+  "description": "Drop-in replacement for GNU diffutils in Rust.",
+  "improvement": "Part of uutils: memory safety and cross-platform portability; no benchmark.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "uutils/diffutils",
+  "stars": 296,
+  "forks": 68,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_topics": [],
+  "repo_description": "Drop-in replacement of diffutils in Rust",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "uutils-util-linux",
+  "name": "uutils util-linux",
+  "repo": "https://github.com/uutils/util-linux",
+  "replaces": "util-linux",
+  "category": "Systems & containers",
+  "description": "Rust reimplementation of the util-linux project.",
+  "improvement": "Memory safe and portable; partial coverage of util-linux tools.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "uutils/util-linux",
+  "stars": 236,
+  "forks": 67,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [],
+  "repo_description": "Rust reimplementation of the util-linux project ",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "sail",
+  "name": "Sail",
+  "repo": "https://github.com/lakehq/sail",
+  "replaces": "Apache Spark",
+  "category": "Databases & data infra",
+  "description": "Drop-in Apache Spark replacement unifying batch, streaming and AI workloads; speaks Spark Connect.",
+  "improvement": "README: ~10x faster than Spark with 98% lower infrastructure costs (derived TPC-H benchmarks); 100% Rust, no JVM.",
+  "hn": [
+   41496033
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "lakehq/sail",
+  "stars": 3564,
+  "forks": 268,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "apache-iceberg",
+   "apache-spark",
+   "arrow",
+   "artificial-intelligence",
+   "big-data",
+   "data-engineering",
+   "datafusion",
+   "delta-lake",
+   "distributed-computing",
+   "iceberg",
+   "lakehouse",
+   "machine-learning",
+   "parquet",
+   "pyspark",
+   "python",
+   "rust",
+   "spark",
+   "spark-connect",
+   "spark-sql",
+   "sql"
+  ],
+  "repo_description": "Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads.",
+  "hn_title": "Sail – Unify stream processing, batch processing and compute-intensive workloads",
+  "hn_points": 79,
+  "hn_date": "2024-09-10",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "weavon",
+  "name": "weavon",
+  "repo": "https://github.com/weavon/weavon",
+  "replaces": "Pandoc",
+  "category": "CLI & Unix utilities",
+  "description": "Drop-in Pandoc 3.14 replacement in safe Rust: 56 input and 83 output formats, built-in PDF engine needing no TeX.",
+  "improvement": "Project claims 99.93% Pandoc compatibility in one ~10 MB Rust binary, 15-50x faster, with a built-in PDF engine that needs no TeX (Show HN).",
+  "hn": [
+   50762625
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "weavon/weavon",
+  "stars": 1342,
+  "forks": 45,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "better-pandoc",
+   "citeproc",
+   "document-converter",
+   "docx",
+   "drop-in-replacement",
+   "epub",
+   "faster-pandoc",
+   "html",
+   "latex",
+   "llm",
+   "lua",
+   "markdown",
+   "pandoc",
+   "pandoc-alternative",
+   "pandoc-replacement",
+   "pdf",
+   "rag",
+   "rust",
+   "weavon",
+   "webassembly"
+  ],
+  "repo_description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
+  "hn_title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+  "hn_points": 167,
+  "hn_date": "2026-12-04",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "sockudo",
+  "name": "Sockudo",
+  "repo": "https://github.com/sockudo/sockudo",
+  "replaces": "Pusher Channels",
+  "category": "Web & cloud",
+  "description": "Self-hosted, high-performance WebSocket server compatible with Pusher at the edge.",
+  "improvement": "Drop-in Pusher protocol replacement with recovery, history, mutable messages, push and AI transport; no verified benchmark.",
+  "hn": [
+   45385231
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "sockudo/sockudo",
+  "stars": 887,
+  "forks": 80,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_topics": [
+   "abbly",
+   "broadcasting",
+   "pusher",
+   "realtime",
+   "rust",
+   "rust-lang",
+   "websocket",
+   "websockets",
+   "ws"
+  ],
+  "repo_description": "Blazingly fast pusher drop-in replacement written in rust",
+  "hn_title": "Show HN: Sockudo – Pusher-compatible WebSocket server in Rust",
+  "hn_points": 4,
+  "hn_date": "2025-09-26",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "hyscribe",
+  "name": "HyScribe",
+  "repo": "https://github.com/hyscaler/HyScribe",
+  "replaces": "WordPress",
+  "category": "Web & cloud",
+  "description": "WordPress in Rust: drop-in replacement that serves an existing WordPress database and wp-content folder.",
+  "improvement": "No PHP runtime, static single binary, WebAssembly-sandboxed extensions with resource limits (README).",
+  "hn": [
+   50744619
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "hyscaler/HyScribe",
+  "stars": 1016,
+  "forks": 31,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "agpl",
+   "block-editor",
+   "blog",
+   "cms",
+   "drop-in-replacement",
+   "gutenberg",
+   "rest-api",
+   "rust",
+   "rust-wordpress",
+   "security",
+   "self-hosted",
+   "webassembly",
+   "wordpress",
+   "wordpress-alternative",
+   "wordpress-in-rust",
+   "wordpress-rust",
+   "wordpress-security"
+  ],
+  "repo_description": "HyScribe: Drop-in WordPress Rust replacement",
+  "hn_title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust",
+  "hn_points": 88,
+  "hn_date": "2026-12-03",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rustrak",
+  "name": "Rustrak",
+  "repo": "https://github.com/rustrak/rustrak",
+  "replaces": "Sentry",
+  "category": "Web & cloud",
+  "description": "Self-hosted Sentry-compatible error tracking (errors, logs, transactions, release health).",
+  "improvement": "README: ~5k events/s with server peaking under 60 MB memory; speaks the Sentry protocol (change one SDK string).",
+  "hn": [
+   50565302
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "rustrak/rustrak",
+  "stars": 2203,
+  "forks": 108,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "apm",
+   "application-monitoring",
+   "crash-reporting",
+   "docker",
+   "error-monitoring",
+   "error-reporting",
+   "error-tracking",
+   "logging",
+   "monitoring",
+   "observability",
+   "open-source",
+   "postgresql",
+   "rust",
+   "rustrak",
+   "self-hosted",
+   "selfhosted",
+   "sentry",
+   "sentry-alternative",
+   "sqlite"
+  ],
+  "repo_description": "Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.",
+  "hn_title": "Rustrak, a self-hosted error tracker for your existing Sentry SDKs",
+  "hn_points": 1,
+  "hn_date": "2026-11-20",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "open-coreui",
+  "name": "Open CoreUI",
+  "repo": "https://github.com/xxnuo/open-coreui",
+  "replaces": "Open WebUI",
+  "category": "Web & cloud",
+  "description": "Open WebUI rewritten in Rust.",
+  "improvement": "Single binary with no Docker/Python/PostgreSQL/Redis dependencies; README claims much lower memory footprint and hardware requirements.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "xxnuo/open-coreui",
+  "stars": 1548,
+  "forks": 112,
+  "archived": false,
+  "license": "",
+  "language": "Svelte",
+  "pushed_at": "2026-04-02",
+  "repo_topics": [
+   "open-coreui",
+   "open-webui",
+   "open-webui-lite"
+  ],
+  "repo_description": "Open CoreUI - A rewritten Open WebUI in Rust, significantly reducing memory and resource usage, requiring no dependency services, no Docker, with both a server version and a Tauri-based desktop client. (formerly Open WebUI Lite)",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "nomo",
+  "name": "Nomo",
+  "repo": "https://github.com/nomo-md/nomo",
+  "replaces": "Typora / Markdown editors",
+  "category": "Desktop apps",
+  "description": "High-performance Markdown editor with a Rust rendering/type-setting engine.",
+  "improvement": "WYSIWYG/source/split modes, fast Rust rendering (author); open source.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "nomo-md/nomo",
+  "stars": 549,
+  "forks": 36,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "markdown",
+   "markdown-editor",
+   "wysiwyg"
+  ],
+  "repo_description": "Nomo 是新一代高性能 Markdown 编辑器，免费、开源。我们用 Rust 重写了 Markdown 排版与渲染引擎，为习惯 Typora 的写作者带来熟悉的所见即所得体验，也让长文更快呈现在眼前。Nomo is a free, open-source, high-performance Markdown editor. Rewritten in Rust, our Markdown layout and rendering engine delivers a familiar WYSIWYG experience for Typora users and faster rendering for long documents.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "shadowsocks-rust",
+  "name": "shadowsocks-rust",
+  "repo": "https://github.com/shadowsocks/shadowsocks-rust",
+  "replaces": "shadowsocks (original C)",
+  "category": "Networking & security",
+  "description": "Rust port of Shadowsocks proxy.",
+  "improvement": "Async Tokio implementation, memory safe, single binary; no benchmark.",
+  "hn": [
+   21028427
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "shadowsocks/shadowsocks-rust",
+  "stars": 11057,
+  "forks": 1464,
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_topics": [
+   "http-proxy",
+   "rust",
+   "security",
+   "shadowsocks",
+   "socks4",
+   "socks5",
+   "transparent-proxy"
+  ],
+  "repo_description": "A Rust port of shadowsocks",
+  "hn_title": "A Rust Port of Shadowsocks",
+  "hn_points": 2,
+  "hn_date": "2019-09-20",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "inferno",
+  "name": "inferno",
+  "repo": "https://github.com/jonhoo/inferno",
+  "replaces": "FlameGraph (Perl scripts)",
+  "category": "Dev tooling & VCS",
+  "description": "Rust port of FlameGraph for generating flame graph SVGs.",
+  "improvement": "Compatible SVG output and a Rust library/cargo subcommand; faster than the Perl scripts (author).",
+  "hn": [
+   21225820
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "jonhoo/inferno",
+  "stars": 2187,
+  "forks": 163,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-01",
+  "repo_topics": [],
+  "repo_description": "A Rust port of FlameGraph",
+  "hn_title": "Inferno: Rust Port of FlameGraph",
+  "hn_points": 2,
+  "hn_date": "2019-10-11",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "goscript",
+  "name": "GoScript",
+  "repo": "https://github.com/oxfeeefeee/goscript",
+  "replaces": "Go (compiler/runtime)",
+  "category": "Languages & runtimes",
+  "description": "Alternative implementation of the Go language specification, written in Rust.",
+  "improvement": "Experimental Go interpreter/compiler; not production parity.",
+  "hn": [
+   28576623
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "oxfeeefeee/goscript",
+  "stars": 1541,
+  "forks": 59,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-05-09",
+  "repo_topics": [
+   "golang",
+   "parser",
+   "programing-language",
+   "rust",
+   "scripting-language",
+   "vm"
+  ],
+  "repo_description": "An alternative implementation of Golang specs, written in Rust for embedding or wrapping.",
+  "hn_title": "Goscript: Go specs implemented as a scripting language in Rust",
+  "hn_points": 53,
+  "hn_date": "2021-09-18",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "redlib",
+  "name": "redlib",
+  "repo": "https://github.com/redlib-org/redlib",
+  "replaces": "libreddit / teddit",
+  "category": "Web & cloud",
+  "description": "Private front-end for Reddit written in Rust.",
+  "improvement": "No JavaScript, no ads/trackers, self-hosted privacy alternative to Reddit's front-end.",
+  "hn": [
+   50172732
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "redlib-org/redlib",
+  "stars": 4085,
+  "forks": 333,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-10-22",
+  "repo_topics": [
+   "privacy",
+   "privacy-friendly-alternatives",
+   "privacy-frontend",
+   "rust"
+  ],
+  "repo_description": " Private front-end for Reddit ",
+  "hn_title": "Tell HN: Reddit JSON endpoints might have been turned off",
+  "hn_points": 8,
+  "hn_date": "2026-10-21",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "i3status-rust",
+  "name": "i3status-rust",
+  "repo": "https://github.com/greshake/i3status-rust",
+  "replaces": "i3status",
+  "category": "CLI & Unix utilities",
+  "description": "Resource-friendly, feature-rich replacement for i3status (status bar blocks).",
+  "improvement": "Many more blocks (async, clickable, icons), low resource use; no benchmark quoted.",
+  "hn": [
+   14371800
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "greshake/i3status-rust",
+  "stars": 3166,
+  "forks": 524,
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_topics": [],
+  "repo_description": "Very resourcefriendly and feature-rich replacement for i3status, written in pure Rust",
+  "hn_title": "Looking for contributors: Fancy i3status replacement in Rust",
+  "hn_points": 3,
+  "hn_date": "2017-05-19",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "pay-respects",
+  "name": "pay-respects",
+  "repo": "https://github.com/iffse/pay-respects",
+  "replaces": "thefuck",
+  "category": "CLI & Unix utilities",
+  "description": "Command suggestions and command-not-found corrector written in Rust.",
+  "improvement": "Single fast binary, no Python startup; no verified benchmark.",
+  "hn": [
+   42640173
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "iffse/pay-respects",
+  "stars": 763,
+  "forks": 40,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-11-06",
+  "repo_topics": [
+   "artificial-intelligence",
+   "bash",
+   "cli",
+   "command-line-tool",
+   "fish",
+   "nushell",
+   "powershell",
+   "productivity",
+   "quality-of-life",
+   "rust",
+   "shell",
+   "zsh"
+  ],
+  "repo_description": "Command suggestions, command-not-found and thefuck replacement written in Rust",
+  "hn_title": "Show HN: pay-respects – RIP command errors and keep yourself in the flow",
+  "hn_points": 3,
+  "hn_date": "2025-01-09",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "pacquet",
+  "name": "pacquet",
+  "repo": "https://github.com/pnpm/pacquet",
+  "replaces": "pnpm",
+  "category": "Dev tooling & VCS",
+  "description": "Official rewrite of the pnpm CLI from TypeScript to Rust.",
+  "improvement": "Work in progress, not production ready; the project has moved into the main pnpm repository (repo archived).",
+  "hn": [
+   47933615
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "pnpm/pacquet",
+  "stars": 1149,
+  "forks": 33,
+  "archived": true,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-07-21",
+  "repo_topics": [],
+  "repo_description": "The official pnpm rewrite in Rust",
+  "hn_title": "Pacquet: pnpm (JavaScript package manager) in-progress rewrite in Rust",
+  "hn_points": 1,
+  "hn_date": "2026-04-28",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rustfs",
+  "name": "RustFS",
+  "repo": "https://github.com/rustfs/rustfs",
+  "replaces": "MinIO",
+  "category": "Web & cloud",
+  "description": "Open-source S3-compatible high-performance object storage system.",
+  "improvement": "Rust-based MinIO alternative; project claims high performance and lower memory (no independent benchmark).",
+  "hn": [
+   45673917
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "rustfs/rustfs",
+  "stars": 37335,
+  "forks": 1753,
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "ai-native",
+   "ai-storage",
+   "amazon-s3",
+   "bigdata",
+   "cloud-native",
+   "filesystem",
+   "minio",
+   "multi-cloud",
+   "object-storage",
+   "objectstorage",
+   "rust",
+   "s3"
+  ],
+  "repo_description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
+  "hn_title": "Rust MinIO Alternative",
+  "hn_points": 38,
+  "hn_date": "2025-10-23",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "openobserve",
+  "name": "OpenObserve",
+  "repo": "https://github.com/openobserve/openobserve",
+  "replaces": "Elasticsearch / Splunk / Datadog",
+  "category": "Web & cloud",
+  "description": "Rust observability platform for logs, metrics, traces and RUM.",
+  "improvement": "Single binary, object-storage-native; project claims much lower storage/resource cost than ELK-style stacks.",
+  "hn": [
+   36280028
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "openobserve/openobserve",
+  "stars": 23448,
+  "forks": 1244,
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "TypeScript",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "analytics",
+   "apm",
+   "datadog",
+   "elasticsearch",
+   "grafana",
+   "jaeger",
+   "kibana",
+   "log-analytics",
+   "log-management",
+   "log-search",
+   "logs",
+   "metrics",
+   "monitoring",
+   "observability",
+   "openobserve",
+   "opentelemetry",
+   "prometheus",
+   "rust-lang",
+   "splunk",
+   "traces"
+  ],
+  "repo_description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
+  "hn_title": "Show HN: OpenObserve – Elasticsearch/Datadog alternative",
+  "hn_points": 198,
+  "hn_date": "2023-06-11",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "horizon",
+  "name": "Horizon",
+  "repo": "https://github.com/horizon-rust/horizon",
+  "replaces": "Minecraft: Java Edition",
+  "category": "Media, graphics & games",
+  "description": "Minecraft Java Edition rewritten in Rust.",
+  "improvement": "Clean-room experimental rewrite; check repo status before relying on feature parity.",
+  "hn": [
+   50438845
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "horizon-rust/horizon",
+  "stars": 15090,
+  "forks": 2523,
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_topics": [
+   "game-engine",
+   "gamedev",
+   "linux",
+   "minecraft",
+   "minecraft-java",
+   "reimplementation",
+   "rust",
+   "voxel",
+   "vulkan",
+   "wgpu"
+  ],
+  "repo_description": "Minecraft 26.3 rewritten in Rust.",
+  "hn_title": "Minecraft: Java Edition 26.3 rewritten from scratch in Rust",
+  "hn_points": 2,
+  "hn_date": "2026-11-10",
+  "updated_at": "2026-12-17"
+ }
+]
