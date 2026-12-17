@@ -45,6 +45,14 @@ GITHUB_QUERIES = [
     "topic:rust-rewrite",
     "topic:rust-alternative",
     '"clone of" rust in:description',
+    # Filter by the GitHub language field instead of requiring the word "Rust" in the
+    # description: many projects omit it (e.g. OpenNOW: "Custom GeForce Now Client").
+    "language:Rust client in:description",
+    "language:Rust alternative in:description",
+    "language:Rust replacement in:description",
+    "language:Rust rewrite in:description",
+    "language:Rust port in:description",
+    "language:Rust clone in:description",
 ]
 
 
@@ -149,12 +157,13 @@ def main() -> None:
     ap.add_argument("--with-comments", action="store_true", help="also scan HN comments (slower)")
     ap.add_argument("--out", default=str(ROOT / "data" / "candidates.json"))
     ap.add_argument("--no-github", action="store_true")
+    ap.add_argument("--no-hn", action="store_true")
     args = ap.parse_args()
 
     projects = json.loads(DATA.read_text())
     existing = existing_repos(projects)
     gh = [] if args.no_github else github_search(existing)
-    hn = hn_scan(existing, args.parquet, args.with_comments)
+    hn = [] if args.no_hn else hn_scan(existing, args.parquet, args.with_comments)
     payload = {"github": gh, "hn": hn}
     Path(args.out).write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n")
     print(f"Wrote {len(gh)} GitHub candidates and {len(hn)} HN candidates to {args.out}")

@@ -4070,5 +4070,30 @@
   "hn_title": "Minecraft: Java Edition 26.3 rewritten from scratch in Rust",
   "hn_date": "2026-11-10",
   "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "opennow",
+  "name": "OpenNOW",
+  "repo": "https://github.com/OpenCloudGaming/OpenNOW",
+  "replaces": "NVIDIA GeForce NOW desktop client",
+  "category": "Media, graphics & games",
+  "description": "Community-built, open-source desktop client for GeForce NOW, with a Qt Quick interface and a native Rust streaming/account engine.",
+  "improvement": "1.0.0 rebuilds the client with Qt Quick and a native Rust streaming engine, replacing the retired Electron app; no Chromium/WebRTC fallback. Still under development (README).",
+  "hn": [
+   47678691
+  ],
+  "sources": [
+   "github-search",
+   "hn"
+  ],
+  "full_name": "OpenCloudGaming/OpenNOW",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "Custom GeForce Now Client Named OpenNOW",
+  "hn_title": "OpenNOW: An open-source desktop client for GeForce NOW",
+  "hn_date": "2026-04-08",
+  "updated_at": "2026-12-17"
  }
 ]

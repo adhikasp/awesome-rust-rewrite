@@ -22,13 +22,16 @@ existing community list [TaKO8Ki/awesome-alternatives-in-rust](https://github.co
    dead, deleted, kids, parts, poll`):
    - story titles matching `rust` + `rewrite|rewritten|port|alternative|replacement|reimplement|clone`;
    - comments matching rewrite-in-Rust language and GitHub URLs; collection comments mentioning ≥4 projects;
-   - repo-URL lookup per project to attach the highest-scoring HN story (`type='story'`).
+   - exact repo-URL lookup per project to attach the highest-scoring HN story (`type='story'`), which
+     catches low-score submissions whose titles never mention Rust (e.g. OpenNOW at 3 points).
    - Queries use DuckDB; note RE2 has no `\m`/`\M`, quote `by`, strip HTML from comments.
 2. **GitHub search API** (`gh api search/repositories`): queries documented in
    [`.agents/skills/rust-rewrites/SKILL.md`](.agents/skills/rust-rewrites/SKILL.md) (`rust rewrite in:description`,
    `rewritten in rust in:description`, `rust port`, `rust replacement`, `"drop-in replacement" rust`,
    `"a rewrite of" rust`, `"rust implementation of"`, `"alternative to" "written in Rust"`,
-   `reimplementation rust`, `topic:rust-rewrite`, `topic:rust-alternative`, `"clone of" rust`).
+   `reimplementation rust`, `topic:rust-rewrite`, `topic:rust-alternative`, `"clone of" rust`), plus
+   language-filtered queries (`language:Rust client|alternative|replacement|rewrite|port|clone in:description`)
+   so repos whose description never says "Rust" are still picked up (e.g. OpenNOW, a GeForce NOW client).
 3. **awesome-alternatives-in-rust** README parsed for candidate projects and their "replaces" relationship.
 4. **Project READMEs** fetched to verify descriptions and improvement claims.
 

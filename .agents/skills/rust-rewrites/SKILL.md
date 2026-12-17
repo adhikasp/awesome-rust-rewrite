@@ -55,9 +55,17 @@ committing; the date in each entry's `updated_at` is the last time its metadata/
    `rust port in:description`, `rust replacement in:description`, `"drop-in replacement" rust in:description`,
    `"a rewrite of" rust in:description`, `"rust implementation of" in:description`,
    `"alternative to" "written in Rust" in:description`, `reimplementation rust in:description`,
-   `topic:rust-rewrite`, `topic:rust-alternative`, `"clone of" rust in:description`.
+   `topic:rust-rewrite`, `topic:rust-alternative`, `"clone of" rust in:description`, plus
+   `language:Rust client in:description`, `language:Rust alternative in:description`,
+   `language:Rust replacement in:description`, `language:Rust rewrite in:description`,
+   `language:Rust port in:description`, `language:Rust clone in:description`.
+   **Do not require the word "Rust" in a description or title.** Many relevant repos (e.g. OpenNOW —
+   "Custom GeForce Now Client") rely on GitHub's `language` field being Rust; query `language:Rust` and
+   filter candidates by the API's `language` field instead.
    HN queries: story titles containing `rust` + `rewrite|rewritten|port|alternative|replacement|reimplement|clone`;
-   comments matching rewrite-in-Rust language plus GitHub URLs. The canonical HN collection thread is
+   comments matching rewrite-in-Rust language plus GitHub URLs. Low-score HN stories are attached later by
+   exact repo-URL lookup in `refresh.py` (e.g. OpenNOW's 3-point story 47678691), so a repo found via
+   GitHub search still gets its HN discussion link. The canonical HN collection thread is
    item [27312564](https://news.ycombinator.com/item?id=27312564) → TaKO8Ki/awesome-alternatives-in-rust.
    You can also checkout `https://github.com/TaKO8Ki/awesome-alternatives-in-rust` README for candidates
    not yet in `data/projects.json`.
