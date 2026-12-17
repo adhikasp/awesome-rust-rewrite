@@ -54,8 +54,9 @@ Media, graphics & games · AI & ML. An entry lives in exactly one category (its 
 
 - editorial fields (maintained by hand): `slug`, `name`, `repo`, `replaces`, `category`, `description`,
   `improvement`, `hn` (story ids), `sources` (`hn`, `awesome-alternatives-in-rust`, `github-search`).
-- metadata fields (refreshed by `scripts/refresh.py` on every run): `full_name`, `stars`, `forks`, `archived`,
-  `license`, `language`, `pushed_at`, `repo_description`, `hn_title`, `hn_points`, `hn_date`, `updated_at`.
+- metadata fields (refreshed by `scripts/refresh.py` on every run): `full_name`, `archived`, `license`,
+  `language`, `pushed_at`, `repo_description`, `hn_title`, `hn_date`, `updated_at`. Star counts and HN scores are
+  deliberately not stored in the list: they go stale quickly and are not part of the entry.
 - `data/projects.csv` is a flat export; `README.md` is generated from the JSON.
 
 ## Refresh
@@ -73,7 +74,8 @@ The full procedure is packaged as an agent skill at
 
 ## Limits
 
-- Stars, forks, archived flags and HN points are a point-in-time snapshot (`updated_at`).
+- Archived flags, licenses and `pushed_at` dates are refreshed on demand; star counts and HN scores are not shown
+  because they go stale quickly. HN links stay stable.
 - Improvement claims are not independently re-benchmarked; they are sourced claims and can drift as projects change.
 - The HN dataset is local and only as fresh as its last dump; GitHub search is ranked and capped per query.
 - This list is not exhaustive; a project's absence is not a judgement.

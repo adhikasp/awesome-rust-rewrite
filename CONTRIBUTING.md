@@ -12,7 +12,7 @@ Thanks for helping keep this list accurate!
    uv run scripts/refresh.py --render-only   # regenerates README.md and data/projects.csv
    uv run scripts/check.py                   # validates data/projects.json
    ```
-   If you can, run `uv run scripts/refresh.py` to refresh GitHub metadata (stars/archived/license) and HN links
+   If you can, run `uv run scripts/refresh.py` to refresh GitHub metadata (archived/license/pushed_at) and HN links
    (needs `gh` authenticated and optionally the HN Parquet dataset).
 4. Open a PR with a short reason (new entry, fix, or archived/claim update). Do not hand-edit `README.md`.
 

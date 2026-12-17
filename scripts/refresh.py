@@ -77,7 +77,7 @@ def save(projects: list[dict]) -> None:
     DATA.write_text(json.dumps(projects, indent=1, ensure_ascii=False) + "\n")
     cols = [
         "slug", "name", "repo", "replaces", "category", "description", "improvement",
-        "hn", "stars", "forks", "archived", "license", "pushed_at", "sources",
+        "hn", "archived", "license", "pushed_at", "sources",
     ]
     with CSV.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
@@ -116,8 +116,6 @@ def gh_meta(url: str) -> dict:
                 d = json.loads(r.read())
         return {
             "full_name": d["full_name"],
-            "stars": d["stargazers_count"],
-            "forks": d["forks_count"],
             "archived": d["archived"],
             "license": (d.get("license") or {}).get("spdx_id") or "",
             "language": d.get("language") or "",
@@ -159,11 +157,11 @@ def update_hn(projects: list[dict], parquet: str) -> None:
     rows = []
     if ids:
         rows = con.execute(
-            """select id, score, title, left(cast(time as varchar), 10)
+            """select id, title, left(cast(time as varchar), 10)
                from read_parquet(?) where type='story' and id in (select unnest(?))""",
             [parquet, ids],
         ).fetchall()
-    meta = {r[0]: {"hn_title": r[2] or "", "hn_points": int(r[1] or 0), "hn_date": r[3] or ""} for r in rows}
+    meta = {r[0]: {"hn_title": r[1] or "", "hn_date": r[2] or ""} for r in rows}
     for p in projects:
         if p.get("hn"):
             m = meta.get(p["hn"][0])
@@ -174,7 +172,7 @@ def update_hn(projects: list[dict], parquet: str) -> None:
         needle = repo.lower()
         try:
             r = con.execute(
-                """select id, score, title, left(cast(time as varchar), 10)
+                """select id, title, left(cast(time as varchar), 10)
                    from read_parquet(?) where type='story' and lower(url) like ?
                    order by score desc limit 1""",
                 [parquet, f"%{needle}%"],
@@ -183,19 +181,7 @@ def update_hn(projects: list[dict], parquet: str) -> None:
             r = None
         if r:
             p["hn"] = [r[0]]
-            p.update({"hn_title": r[2] or "", "hn_points": int(r[1] or 0), "hn_date": r[3] or ""})
-
-
-def fmt_stars(n: int | None) -> str:
-    if not n:
-        return "—"
-    if n >= 100_000:
-        return f"{n / 1000:.0f}k"
-    if n >= 10_000:
-        return f"{n / 1000:.1f}k"
-    if n >= 1000:
-        return f"{n / 1000:.2f}k"
-    return str(n)
+            p.update({"hn_title": r[1] or "", "hn_date": r[2] or ""})
 
 
 def cell(s: str | None) -> str:
@@ -204,9 +190,6 @@ def cell(s: str | None) -> str:
 
 def render(projects: list[dict]) -> str:
     today = date.today().isoformat()
-    total_stars = sum(p.get("stars", 0) or 0 for p in projects)
-    with_hn = sum(1 for p in projects if p.get("hn"))
-    archived = sum(1 for p in projects if p.get("archived"))
     lines: list[str] = []
     a = lines.append
     a("# Awesome Rust Rewrites [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)")
@@ -214,47 +197,35 @@ def render(projects: list[dict]) -> str:
     a("A curated list of open-source software **rewritten in Rust** as alternatives to established tools — "
       "with what each one replaces, the improvement it claims, and Hacker News discussion where it exists.")
     a("")
-    a(f"**{len(projects)} projects** · **{len(CATEGORIES)} categories** · "
-      f"**{total_stars:,} GitHub stars combined** · **{with_hn} with HN threads**"
-      + (f" · {archived} archived" if archived else ""))
-    a("")
     a("Every row is a real open-source repository. Claims in the *Improvement* column are attributed to the "
-      "project's README/benchmarks or an HN thread and are not independently re-run; contested numbers are marked. "
-      "Data snapshot: **" + today + "**.")
-    a("")
-    a("> **Refresh it yourself.** This repo ships a refresh script and an agent skill that describe and automate "
-      "the methodology: [`scripts/refresh.py`](scripts/refresh.py) and "
-      "[`.agents/skills/rust-rewrites/SKILL.md`](.agents/skills/rust-rewrites/SKILL.md). "
-      "See [`methodology.md`](methodology.md) for sources and inclusion rules.")
+      "project's README/benchmarks or an HN thread and are not independently re-run; contested numbers are marked.")
     a("")
     a("## Contents")
     a("")
     for i, cat in enumerate(CATEGORIES, 1):
-        n = sum(1 for p in projects if p.get("category") == cat)
         anchor = re.sub(r"[^a-z0-9 -]", "", cat.lower()).replace(" ", "-")
-        a(f"{i}. [{cat}](#{anchor}) ({n})")
+        a(f"{i}. [{cat}](#{anchor})")
     a("")
-    for i, cat in enumerate(CATEGORIES, 1):
+    for cat in CATEGORIES:
         rows = sorted(
             [p for p in projects if p.get("category") == cat],
-            key=lambda p: (-(p.get("stars", 0) or 0), p["name"].lower()),
+            key=lambda p: p["name"].lower(),
         )
         a(f"## {cat}")
         a("")
         a(f"*{CATEGORY_BLURBS.get(cat, '')}*")
         a("")
-        a("| Project | Replaces | What it is | Improvement over the original | HN | Stars |")
-        a("|---|---|---|---|---|---|")
+        a("| Project | Replaces | What it is | Improvement over the original | HN discussion |")
+        a("|---|---|---|---|---|")
         for p in rows:
             name = p["name"] + (" *(archived)*" if p.get("archived") else "")
             proj = f"[{cell(name)}]({p['repo']})"
             hn = ""
             if p.get("hn"):
                 hid = p["hn"][0]
-                pts = p.get("hn_points")
-                hn = f"[{pts} pts](https://news.ycombinator.com/item?id={hid})" if pts else f"[thread](https://news.ycombinator.com/item?id={hid})"
+                hn = f"[HN thread](https://news.ycombinator.com/item?id={hid})"
             a(f"| {proj} | {cell(p.get('replaces'))} | {cell(p.get('description'))} | "
-              f"{cell(p.get('improvement'))} | {hn} | {fmt_stars(p.get('stars'))} |")
+              f"{cell(p.get('improvement'))} | {hn} |")
         a("")
     a("## Contributing")
     a("")
