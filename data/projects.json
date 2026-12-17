@@ -4095,5 +4095,1077 @@
   "hn_title": "OpenNOW: An open-source desktop client for GeForce NOW",
   "hn_date": "2026-04-08",
   "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "jan",
+  "name": "Jan",
+  "repo": "https://github.com/janhq/jan",
+  "replaces": "ChatGPT desktop app",
+  "category": "Desktop apps",
+  "description": "Desktop app for running local LLMs completely offline, with custom assistants, an OpenAI-compatible local API and MCP support.",
+  "improvement": "Runs 100% offline on the user's machine instead of a cloud chat service; README describes itself as an open-source ChatGPT replacement.",
+  "hn": [
+   40736582
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "janhq/jan",
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-11-23",
+  "repo_description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+  "hn_title": "Jan: Open-source alternative to ChatGPT that runs 100% offline on your computer",
+  "hn_date": "2024-06-20",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "meetily",
+  "name": "Meetily",
+  "repo": "https://github.com/Zackriya-Solutions/meetily",
+  "replaces": "Otter.ai and cloud meeting note-takers",
+  "category": "AI & ML",
+  "description": "Privacy-first AI meeting assistant that captures meetings, transcribes in real time and generates summaries with a local model by default.",
+  "improvement": "All processing happens locally with on-device transcription (Whisper/Parakeet) and optional local Ollama, so audio never leaves the machine.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "Zackriya-Solutions/meetily",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "kuse-cowork",
+  "name": "Kuse Cowork",
+  "repo": "https://github.com/kuse-ai/kuse_cowork",
+  "replaces": "Claude Cowork",
+  "category": "AI & ML",
+  "description": "Lightweight, model-agnostic open-source desktop cowork agent with bring-your-own-key model access.",
+  "improvement": "Local-first execution with any model (BYOK) and full privacy control instead of a single-vendor hosted product; agent written in Rust.",
+  "hn": [
+   46677860
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "kuse-ai/kuse_cowork",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-10-31",
+  "repo_description": "Open-source Alternative to Claude Cowork Desktop App By Kuse",
+  "hn_title": "Show HN: Kuse Cowork – An open source, BYOK alternative to Claude Cowork",
+  "hn_date": "2026-01-19",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "sculta",
+  "name": "Sculta",
+  "repo": "https://github.com/wrong-nebula/sculta",
+  "replaces": "Headless Blender (bpy) for agent-driven 3D modeling",
+  "category": "Media, graphics & games",
+  "description": "Pure-Rust headless 3D mesh modeling, boolean and studio-render engine driven by a declarative pipe language.",
+  "improvement": "README benchmark vs headless Blender: 1,306.8 ms to 15.3 ms cold-start + GLB export (~77-89x faster), 223 MB to 6-14 MB peak RSS, pass rate 79.1% to 95.5-100%, replacing a 953 MB stack.",
+  "hn": [
+   50836105
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "wrong-nebula/sculta",
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-14",
+  "repo_description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+  "hn_title": "Scula: 1.2 MB pure-Rust 3D modeling engine, an alternative to headless Blender",
+  "hn_date": "2026-12-10",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "cap",
+  "name": "Cap",
+  "repo": "https://github.com/CapSoftware/Cap",
+  "replaces": "Loom",
+  "category": "Media, graphics & games",
+  "description": "Open-source screen recorder and async video sharing app with polished local editing, share links, comments, transcripts and analytics.",
+  "improvement": "Desktop app is native Rust with GPUI instead of Electron; fully self-hostable with custom S3 storage.",
+  "hn": [
+   41741422
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "CapSoftware/Cap",
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+  "hn_title": "Show HN: Reintroducing Cap, the open source Loom alternative",
+  "hn_date": "2024-10-04",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "concat",
+  "name": "Concat",
+  "repo": "https://github.com/jub0t/Concat",
+  "replaces": "CapCut",
+  "category": "Media, graphics & games",
+  "description": "Free, open-source cross-platform video editor with auto-captions, voice isolation, background removal and a multi-track timeline.",
+  "improvement": "100% local and offline: no watermarks, account or paywall, with AI features running on-device; Rust core.",
+  "hn": [
+   49749773
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "jub0t/Concat",
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_description": "The open-source CapCut alternative (with MCP).",
+  "hn_title": "Show HN: Concat: the open-source CapCut replacement.",
+  "hn_date": "2026-09-18",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "servo",
+  "name": "Servo",
+  "repo": "https://github.com/servo/servo",
+  "replaces": "Browser engines such as Gecko and WebKit",
+  "category": "Web & cloud",
+  "description": "Prototype parallel web browser engine written in Rust.",
+  "improvement": "Memory-safe engine built for parallelism and embedding; runs on macOS, Linux, Windows, Android and OpenHarmony.",
+  "hn": [
+   24156504
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "servo/servo",
+  "archived": false,
+  "license": "MPL-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+  "hn_title": "What's the future of Servo?",
+  "hn_date": "2020-08-14",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "sonic",
+  "name": "Sonic",
+  "repo": "https://github.com/valeriansaliou/sonic",
+  "replaces": "Elasticsearch (lightweight use cases)",
+  "category": "Databases & data infra",
+  "description": "Lightweight search backend that normalizes natural-language queries, autocompletes and suggests, with a small binary and low RAM use.",
+  "improvement": "README: microsecond-range search responses under load at ~30 MB RAM; used at Crisp to index half a billion objects on a $5/month 1-vCPU server.",
+  "hn": [
+   33315237
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "valeriansaliou/sonic",
+  "archived": false,
+  "license": "MPL-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-07",
+  "repo_description": "🦔 Fast, lightweight & schema-less search backend. An alternative to Elasticsearch that runs on a few MBs of RAM.",
+  "hn_title": "Sonic: Fast, lightweight and schema-less search backend",
+  "hn_date": "2022-10-24",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rustscan",
+  "name": "RustScan",
+  "repo": "https://github.com/bee-san/RustScan",
+  "replaces": "Nmap",
+  "category": "Networking & security",
+  "description": "Modern port scanner that finds open ports fast and pipes results into Nmap for service detection.",
+  "improvement": "README: ships a 3-second CI performance regression test with Hyperfine and claims 'the modern port scanner'; designed to hand off to Nmap.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "bee-san/RustScan",
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-07",
+  "repo_description": "🤖 The Modern Port Scanner 🤖",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "yaak",
+  "name": "Yaak",
+  "repo": "https://github.com/mountain-loop/yaak",
+  "replaces": "Postman / Insomnia",
+  "category": "Dev tooling & VCS",
+  "description": "Desktop API client for REST, GraphQL, SSE, WebSocket and gRPC built with Tauri, Rust and React.",
+  "improvement": "Tauri and Rust instead of Electron, no telemetry and no cloud lock-in; imports collections from Postman, Insomnia, OpenAPI, Swagger and curl.",
+  "hn": [
+   44819464
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "mountain-loop/yaak",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_description": "The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬",
+  "hn_title": "Yaak, an intuitive desktop API client",
+  "hn_date": "2025-08-07",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rustyfiles",
+  "name": "RustyFiles",
+  "repo": "https://github.com/gelenmedya/rustyfiles",
+  "replaces": "Windows File Explorer",
+  "category": "Desktop apps",
+  "description": "File manager for Windows and macOS with tabs, dual panes and archives that open like folders.",
+  "improvement": "README benchmarks vs File Explorer: 0.1 s to open a folder of 100,000 files (1.15 s), 1.0 s vs 17 s to copy 10,000 small files (17x faster), 0.02 s vs 2.3 s to recycle 20,000 files, 10x faster RAR than UnRAR.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "gelenmedya/rustyfiles",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "websocat",
+  "name": "websocat",
+  "repo": "https://github.com/vi/websocat",
+  "replaces": "netcat / curl / socat for WebSockets",
+  "category": "Networking & security",
+  "description": "Command-line client and server for WebSockets: netcat, curl and socat for WebSockets.",
+  "improvement": "Does in one small Rust binary what netcat, curl and socat do for TCP, with client, server and proxy modes.",
+  "hn": [
+   32133650
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "vi/websocat",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_description": "Command-line client for WebSockets, like netcat (or curl) for ws:// with advanced socat-like functions",
+  "hn_title": "websocat: Command-line client for WebSocket like netcat or curl",
+  "hn_date": "2022-07-18",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "warpgate",
+  "name": "Warpgate",
+  "repo": "https://github.com/warp-tech/warpgate",
+  "replaces": "Commercial SSH/HTTPS/database bastion hosts",
+  "category": "Networking & security",
+  "description": "Smart, transparent bastion host for SSH, HTTPS, Kubernetes, MySQL, PostgreSQL, RDP and VNC that needs no client app or SSH wrapper.",
+  "improvement": "Written in 100% safe Rust; transparent access without client-side software or SSH wrappers.",
+  "hn": [
+   31062399
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "warp-tech/warpgate",
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_description": "Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software",
+  "hn_title": "Warpgate: Smart SSH bastion that works with any SSH client",
+  "hn_date": "2022-04-18",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "zerobrew",
+  "name": "zerobrew",
+  "repo": "https://github.com/zerobrewhq/zerobrew",
+  "replaces": "Homebrew",
+  "category": "Dev tooling & VCS",
+  "description": "Fast drop-in replacement for Homebrew's install commands.",
+  "improvement": "README benchmark over 100 packages: median 7.5x faster cold and 62x faster warm installs; CI enforces at least 1.5x cold / 3x warm over Homebrew.",
+  "hn": [
+   50001580
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "zerobrewhq/zerobrew",
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-03",
+  "repo_description": "An up to 10x faster Homebrew client",
+  "hn_title": "Zerobrew: A faster alternative to Homebrew",
+  "hn_date": "2026-10-08",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "sccache",
+  "name": "sccache",
+  "repo": "https://github.com/mozilla/sccache",
+  "replaces": "ccache",
+  "category": "Dev tooling & VCS",
+  "description": "Shared compilation cache used as a compiler wrapper, storing results on local disk or cloud storage backends.",
+  "improvement": "ccache-like caching with multi-level caching and several cloud storage backends in one Rust tool.",
+  "hn": [
+   38732717
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "mozilla/sccache",
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_description": "Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.",
+  "hn_title": "Mozilla sccache: ccache with cloud storage",
+  "hn_date": "2023-12-22",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "winrust",
+  "name": "WinRust",
+  "repo": "https://github.com/Lemxy/WinRust",
+  "replaces": "Windows File Explorer, taskbar and Task Manager",
+  "category": "Desktop apps",
+  "description": "Rust rebuild of the Windows taskbar, File Explorer, file search and Task Manager.",
+  "improvement": "README: folder window opens in 60 ms instead of 420 ms, whole C: drive search in 45 ms, no .NET or Electron, 46 MB vs 366 MB for Explorer.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "Lemxy/WinRust",
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "mountpoint-s3",
+  "name": "Mountpoint for Amazon S3",
+  "repo": "https://github.com/awslabs/mountpoint-s3",
+  "replaces": "s3fs-style S3 mounts",
+  "category": "Web & cloud",
+  "description": "File client from AWS that mounts an Amazon S3 bucket as a local filesystem.",
+  "improvement": "Written in Rust for high-throughput access, and can read large objects from many instances concurrently without downloading them first.",
+  "hn": [
+   35155944
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "awslabs/mountpoint-s3",
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-14",
+  "repo_description": "A simple, high-throughput file client for mounting an Amazon S3 bucket as a local file system.",
+  "hn_title": "Mountpoint – file client for S3 written in Rust, from AWS",
+  "hn_date": "2023-03-15",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "trailbase",
+  "name": "TrailBase",
+  "repo": "https://github.com/trailbaseio/trailbase",
+  "replaces": "Firebase / Supabase",
+  "category": "Databases & data infra",
+  "description": "Single-executable backend with type-safe REST and realtime APIs, auth, admin UI and SQLite (or Postgres) storage built on Rust, Wasmtime and SQLite.",
+  "improvement": "One self-hosted binary replaces a hosted Firebase-style stack, with a built-in WebAssembly runtime and sub-millisecond API claims.",
+  "hn": [
+   42336207
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "trailbaseio/trailbase",
+  "archived": false,
+  "license": "OSL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_description": "An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime.",
+  "hn_title": "Trailbase: Fast, single-file, open-source app server built using Rust and SQLite",
+  "hn_date": "2024-12-06",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "hickory-dns",
+  "name": "Hickory DNS",
+  "repo": "https://github.com/hickory-dns/hickory-dns",
+  "replaces": "BIND",
+  "category": "Networking & security",
+  "description": "DNS server and client libraries written in Rust.",
+  "improvement": "README FAQ: a DNS server written in a memory-safe language, aiming to be high performance and more resistant to security issues than C implementations.",
+  "hn": [
+   47114590
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "hickory-dns/hickory-dns",
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "A Rust based DNS client, server, and resolver",
+  "hn_title": "Hickory-DNS: a Rust based DNS client, server, and resolver",
+  "hn_date": "2026-02-23",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "prism-download-manager",
+  "name": "Prism",
+  "repo": "https://github.com/FortoGraphy/prism-download-manager",
+  "replaces": "Internet Download Manager (IDM)",
+  "category": "Desktop apps",
+  "description": "Open-source download manager for Windows, macOS and Linux.",
+  "improvement": "README: multi-connection engine up to 15x faster than a normal browser download on throttling servers, benchmarked against curl and aria2c.",
+  "hn": [
+   50155183
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "FortoGraphy/prism-download-manager",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-14",
+  "repo_description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+  "hn_title": "Prism – a fast, open-source IDM alternative for Windows and Linux",
+  "hn_date": "2026-10-20",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "asterinas",
+  "name": "Asterinas",
+  "repo": "https://github.com/asterinas/asterinas",
+  "replaces": "Linux kernel",
+  "category": "Systems & containers",
+  "description": "Linux-compatible general-purpose OS kernel built from scratch in Rust.",
+  "improvement": "Clean-slate memory-safe kernel aiming for Linux-matching performance, with a novel memory-management scheme (CortenMM) for CPU scalability.",
+  "hn": [
+   41847640
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "asterinas/asterinas",
+  "archived": false,
+  "license": "MPL-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "Asterinas aims to be a production-grade Linux alternative—memory safe, high-performance, and more.",
+  "hn_title": "Asterinas: OS kernel written in Rust and providing Linux-compatible ABI",
+  "hn_date": "2024-10-15",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "jaq",
+  "name": "jaq",
+  "repo": "https://github.com/01mf02/jaq",
+  "replaces": "jq",
+  "category": "CLI & Unix utilities",
+  "description": "Clone of the JSON processor jq with support for YAML, CBOR, TOML and XML.",
+  "improvement": "README benchmarks: faster than jq on many benchmarks.",
+  "hn": [
+   38461249
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "01mf02/jaq",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_description": "A jq clone focussed on correctness, speed, and simplicity",
+  "hn_title": "Jaq – A jq clone focused on correctness, speed, and simplicity",
+  "hn_date": "2023-11-29",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "findomain",
+  "name": "Findomain",
+  "repo": "https://github.com/Findomain/Findomain",
+  "replaces": "Amass / Sublist3r and other subdomain enumerators",
+  "category": "Networking & security",
+  "description": "Subdomain enumerator using Certificate Transparency logs and well-tested APIs, no brute-forcing.",
+  "improvement": "Certificate Transparency log approach; README claims it is much faster and more reliable than alternatives.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "Findomain/Findomain",
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-14",
+  "repo_description": "The fastest and complete solution for domain recognition. Supports screenshoting, port scan, HTTP check, data import from other tools, subdomain monitoring, alerts via Discord, Slack and Telegram, multiple API Keys for sources and much more.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "atac",
+  "name": "ATAC",
+  "repo": "https://github.com/Julien-cpsn/ATAC",
+  "replaces": "Postman / Insomnia / Bruno",
+  "category": "CLI & Unix utilities",
+  "description": "Terminal API client for HTTP requests with collections and environments, based on Postman, Insomnia and Bruno workflows, with no GUI needed.",
+  "improvement": "Runs in the terminal; README: single binary of ~5-15 MB depending on platform (it bundles a JavaScript runtime).",
+  "hn": [
+   40054649
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "Julien-cpsn/ATAC",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-10-19",
+  "repo_description": "A simple API client (postman like) in your terminal",
+  "hn_title": "ATAC: A simple API client (postman like) in your terminal",
+  "hn_date": "2024-04-17",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "tgrep",
+  "name": "tgrep",
+  "repo": "https://github.com/microsoft/tgrep",
+  "replaces": "grep / ripgrep",
+  "category": "CLI & Unix utilities",
+  "description": "Trigram-indexed regex grep with a client/server architecture for fast regex search in large codebases.",
+  "improvement": "Index-backed search; integrated into GitHub Copilot CLI to power its grep searches across large repositories.",
+  "hn": [
+   49598380
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "microsoft/tgrep",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "Trigram-indexed grep with a client/server architecture for fast regex search in large codebases locally",
+  "hn_title": "Microsoft Tgrep: Trigram-indexed grep",
+  "hn_date": "2026-09-07",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "gitu",
+  "name": "Gitu",
+  "repo": "https://github.com/altsem/gitu",
+  "replaces": "Magit (and lazygit-style Git TUIs)",
+  "category": "Dev tooling & VCS",
+  "description": "Terminal UI Git porcelain inspired by Magit, living outside Emacs.",
+  "improvement": "Brings Magit-style hunk/line staging and commit workflows to a standalone Rust terminal UI.",
+  "hn": [
+   39666520
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "altsem/gitu",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-11-26",
+  "repo_description": "A TUI Git client inspired by Magit",
+  "hn_title": "A TUI Git client inspired by Magit",
+  "hn_date": "2024-03-11",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "kubie",
+  "name": "kubie",
+  "repo": "https://github.com/kubie-org/kubie",
+  "replaces": "kubectx / kubens",
+  "category": "Systems & containers",
+  "description": "kubectl context and namespace switcher that runs a shell per context with its own kubeconfig and prompt.",
+  "improvement": "Each context runs in an isolated subshell, so switching never leaks a context between shells; fzf-style menu via skim.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "kubie-org/kubie",
+  "archived": false,
+  "license": "Zlib",
+  "language": "Rust",
+  "pushed_at": "2026-12-12",
+  "repo_description": "A more powerful alternative to kubectx and kubens",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "somo",
+  "name": "somo",
+  "repo": "https://github.com/theopfr/somo",
+  "replaces": "netstat",
+  "category": "CLI & Unix utilities",
+  "description": "Human-friendly socket and port monitor for Linux and macOS.",
+  "improvement": "Readable, compact output for socket and port monitoring compared with netstat's raw table.",
+  "hn": [
+   44227207
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "theopfr/somo",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-14",
+  "repo_description": "A human-friendly alternative to netstat for socket and port monitoring on Linux and macOS.",
+  "hn_title": "Show HN: Somo – a human friendly alternative to netstat",
+  "hn_date": "2025-06-10",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "squirreldisk",
+  "name": "SquirrelDisk",
+  "repo": "https://github.com/adileo/squirreldisk",
+  "replaces": "WinDirStat / Disk Inventory X / Baobab",
+  "category": "Desktop apps",
+  "description": "Disk space visualizer and cleanup tool for macOS, Windows and Linux.",
+  "improvement": "Rebuilt in native Rust: about an 8 MB app that starts instantly and maps millions of files with little memory.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "adileo/squirreldisk",
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_description": "Free, open-source disk usage analyzer for macOS, Windows and Linux. See what fills your disk, servers (SSH) and cloud storage in an animated sunburst or treemap, and clean it up safely. A DaisyDisk, WizTree and WinDirStat alternative, in native Rust 🦀",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "oxideterm",
+  "name": "OxideTerm",
+  "repo": "https://github.com/AnalyseDeCircuit/oxideterm",
+  "replaces": "PuTTY / Xshell / Termius",
+  "category": "Desktop apps",
+  "description": "Native SSH client with integrated SFTP, config editing and port forwarding for macOS, Windows and Linux.",
+  "improvement": "GPU-drawn with GPUI and no Electron/WebView: ~81.3 MB vs 318.7 MB idle on macOS and 23.5 MB vs 182.4 MB on Windows compared with its earlier Tauri build.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "AnalyseDeCircuit/oxideterm",
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "A high-performance terminal emulator and SSH client. More sessions, less memory.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rqbit",
+  "name": "rqbit",
+  "repo": "https://github.com/ikatson/rqbit",
+  "replaces": "Transmission / qBittorrent",
+  "category": "Media, graphics & games",
+  "description": "BitTorrent client in Rust with an HTTP API, web UI, desktop app and library.",
+  "improvement": "README: reported faster than other clients with default settings, memory in the tens of MB (good for Raspberry Pi), and a report of saturating a 20 Gbps link.",
+  "hn": [
+   38506835
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "ikatson/rqbit",
+  "archived": false,
+  "license": "NOASSERTION",
+  "language": "Rust",
+  "pushed_at": "2026-11-03",
+  "repo_description": "A bittorrent client in Rust",
+  "hn_title": "Show HN: Rqbit – bittorent CLI and desktop app written in Rust",
+  "hn_date": "2023-12-03",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "globalprotect-openconnect",
+  "name": "GlobalProtect-openconnect",
+  "repo": "https://github.com/yuezk/GlobalProtect-openconnect",
+  "replaces": "Palo Alto GlobalProtect client",
+  "category": "Networking & security",
+  "description": "Open-source GlobalProtect VPN client for Windows, macOS, Linux, FreeBSD and OpenBSD, with SAML SSO, MFA and YubiKey support.",
+  "improvement": "Built in Rust with CLI and GUI, providing a native open-source client for GlobalProtect portals.",
+  "hn": [
+   28680732
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "yuezk/GlobalProtect-openconnect",
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_description": "GlobalProtect VPN client for Windows, macOS, Linux, FreeBSD, and OpenBSD. Built in Rust with SAML SSO, MFA, YubiKey, client certificates, and local SOCKS5 proxy mode.",
+  "hn_title": "A GlobalProtect VPN Client (GUI) for Linux, Support SAML",
+  "hn_date": "2021-09-28",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "usque-app",
+  "name": "Usque",
+  "repo": "https://github.com/GeorgeXie2333/usque-app",
+  "replaces": "Cloudflare WARP official client",
+  "category": "Networking & security",
+  "description": "Unofficial cross-platform client compatible with Cloudflare WARP, built on a Rust MASQUE engine.",
+  "improvement": "Rust MASQUE engine over HTTP/3 with batched UDP I/O and segmentation offload; system VPN, SOCKS5 and HTTP proxy share one WARP connection.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "GeorgeXie2333/usque-app",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "lurk",
+  "name": "lurk",
+  "repo": "https://github.com/JakWai01/lurk",
+  "replaces": "strace",
+  "category": "CLI & Unix utilities",
+  "description": "Simple, pretty alternative to strace for tracing system calls of a process or command.",
+  "improvement": "Colorized, formatted output and JSON output for piping into jq, covering the most important strace use cases.",
+  "hn": [
+   32275902
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "JakWai01/lurk",
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2026-04-20",
+  "repo_description": "A pretty (simple) alternative to strace.",
+  "hn_title": "Show HN: A simple, pretty alternative to strace written in Rust",
+  "hn_date": "2022-07-29",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "tvix",
+  "name": "Tvix",
+  "repo": "https://github.com/tvlfyi/tvix",
+  "replaces": "C++ Nix",
+  "category": "Systems & containers",
+  "description": "Rust implementation of the Nix language and package manager.",
+  "improvement": "Aims at 1:1 replacements of C++ Nix components with Rust implementations.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "tvlfyi/tvix",
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-08",
+  "repo_description": "Tvix - A Rust implementation of Nix. Read-only mirror of https://code.tvl.fyi/tree/tvix",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "websurfx",
+  "name": "Websurfx",
+  "repo": "https://github.com/neon-mmd/websurfx",
+  "replaces": "SearXNG",
+  "category": "Web & cloud",
+  "description": "Modern, privacy-respecting metasearch engine written in Rust.",
+  "improvement": "Rust implementation with Docker or bare-metal setup and selectable compression and encryption levels focused on speed and privacy.",
+  "hn": [
+   35771763
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "neon-mmd/websurfx",
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-01",
+  "repo_description": ":rocket: An open source alternative to searx which provides a modern-looking :sparkles:, lightning-fast :zap:, privacy respecting :disguised_face:, secure :lock: meta search engine",
+  "hn_title": "Websurfx – A modern looking fast, privacy repecting secure meta search engine",
+  "hn_date": "2023-05-01",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "moonshine",
+  "name": "Moonshine",
+  "repo": "https://github.com/hgaiser/moonshine",
+  "replaces": "Sunshine",
+  "category": "Media, graphics & games",
+  "description": "Headless streaming server (game streaming host) for Moonlight clients, written in Rust.",
+  "improvement": "Each stream runs in its own isolated compositor sandbox while the host PC stays usable; GPU H.264/HEVC/AV1 encoding and a WebGPU wavelet codec for browser streams.",
+  "hn": [
+   48972970
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "hgaiser/moonshine",
+  "archived": false,
+  "license": "BSD-2-Clause",
+  "language": "Rust",
+  "pushed_at": "2026-12-08",
+  "repo_description": "Headless streaming server for Moonlight clients, written in Rust.",
+  "hn_title": "Moonshine: Lets you stream games from your PC to any device running Moonlight",
+  "hn_date": "2026-07-20",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "dorion",
+  "name": "Dorion",
+  "repo": "https://github.com/SpikeHD/Dorion",
+  "replaces": "Discord desktop client",
+  "category": "Desktop apps",
+  "description": "Alternative Discord client aimed at lower-spec or storage-sensitive PCs, with themes and plugins.",
+  "improvement": "README: significantly smaller than the original Discord client and other web-based alternatives, with Shelter and Vencord built in.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "SpikeHD/Dorion",
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-13",
+  "repo_description": "Tiny alternative Discord client with a smaller footprint, snappier startup, themes, plugins and more!",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "kividb",
+  "name": "KiviDB",
+  "repo": "https://github.com/kividbio/kividb",
+  "replaces": "Redis / Valkey",
+  "category": "Databases & data infra",
+  "description": "Multi-threaded key-value database speaking the Redis protocol (RESP2 and RESP3), with built-in text and vector search and snapshot/AOF persistence.",
+  "improvement": "README benchmark on 32-core AWS bare metal: 21.5M pipelined GETs/s, 9x Redis 8.10 and 2.4x Dragonfly, at 0.36 ms p99.",
+  "hn": [
+   50152541
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "kividbio/kividb",
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "A fast, multi-threaded Redis® and Valkey alternative written in Rust: drop-in compatible, with full-text and vector search built in",
+  "hn_title": "Show HN: KiviDB, a faster Redis-compatible memory database and vector cache",
+  "hn_date": "2026-10-19",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "rucene",
+  "name": "Rucene",
+  "repo": "https://github.com/zhihu/rucene",
+  "replaces": "Apache Lucene",
+  "category": "Databases & data infra",
+  "description": "Rust port of Apache Lucene: a full-text search index library and API.",
+  "improvement": "README: index searcher in production serving all search traffic at Zhihu since July 2018; index writer serving real-time search since May 2019.",
+  "hn": [
+   20052735
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "zhihu/rucene",
+  "archived": false,
+  "license": "Apache-2.0",
+  "language": "Rust",
+  "pushed_at": "2024-02-16",
+  "repo_description": "Rust port of Lucene",
+  "hn_title": "Rucene: Rust Port of Lucene",
+  "hn_date": "2019-05-30",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "proxelar",
+  "name": "Proxelar",
+  "repo": "https://github.com/emanuele-em/proxelar",
+  "replaces": "mitmproxy / Charles Proxy",
+  "category": "Networking & security",
+  "description": "Scriptable single-binary local traffic workbench for HTTP, HTTPS and WebSocket debugging: capture, inspect, intercept, replay and rewrite traffic.",
+  "improvement": "Single binary with a native HTTP/1, HTTP/2 and HTTP/3 protocol core without Hyper in the proxy data path, usable from terminal or browser.",
+  "hn": [
+   47220224
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "emanuele-em/proxelar",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-11",
+  "repo_description": "Scriptable local traffic workbench for inspecting, intercepting, replaying, and rewriting HTTP/HTTPS and WebSocket traffic.",
+  "hn_title": "Show HN: Proxelar – MitM proxy with (rata)TUI, terminal, and web interface",
+  "hn_date": "2026-03-02",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "hwatch",
+  "name": "hwatch",
+  "repo": "https://github.com/blacknon/hwatch",
+  "replaces": "watch",
+  "category": "CLI & Unix utilities",
+  "description": "Alternative watch command that records command execution results and can display history and diffs.",
+  "improvement": "Keeps output history so you can review diffs after the fact, plus hooks and JSON output that plain watch lacks.",
+  "hn": [
+   30334834
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "blacknon/hwatch",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-08-30",
+  "repo_description": "hwatch: alternative watch command with history, diff view, JSONL logging, and change hooks. since 2018.",
+  "hn_title": "Hwatch: A modern alternative to the watch command",
+  "hn_date": "2022-02-15",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "artifact-keeper",
+  "name": "Artifact Keeper",
+  "repo": "https://github.com/artifact-keeper/artifact-keeper",
+  "replaces": "JFrog Artifactory / Sonatype Nexus",
+  "category": "Dev tooling & VCS",
+  "description": "Enterprise-grade open-source artifact registry supporting 45+ package formats, built with Rust.",
+  "improvement": "Built-in tooling to migrate repositories, artifacts and permissions from JFrog Artifactory, plus a Wasmtime sandboxed plugin runtime.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "artifact-keeper/artifact-keeper",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-16",
+  "repo_description": "Open-source universal artifact registry. Drop-in Artifactory/Nexus alternative with 40+ package formats, security scanning, WASM plugins, and edge replication.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "look",
+  "name": "Look",
+  "repo": "https://github.com/kunkka19xx/look",
+  "replaces": "Raycast / Spotlight",
+  "category": "Desktop apps",
+  "description": "Keyboard-first, local-first launcher for macOS, Windows and Linux: apps, files, folders, clipboard history and quick commands.",
+  "improvement": "Rust core under a native SwiftUI app on macOS and a GPU-drawn GPUI shell on Windows and Linux, with no browser engine.",
+  "hn": [
+   50686048
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "kunkka19xx/look",
+  "archived": false,
+  "license": "GPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "An open-source, cross OS, community-driven launcher. A lightweight alternative to Spotlight and Raycast. Made with ❤️ from Viet Nam 🇻🇳",
+  "hn_title": "Show HN: macOS Spotlight Replacement",
+  "hn_date": "2026-11-29",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "fakecloud",
+  "name": "fakecloud",
+  "repo": "https://github.com/faiscadev/fakecloud",
+  "replaces": "LocalStack",
+  "category": "Web & cloud",
+  "description": "Local AWS cloud emulator for integration testing and local development: single binary, no account or auth token.",
+  "improvement": "README: drop-in for LocalStack with 260,001 Smithy-model-generated conformance test variants per commit, ~300 ms startup and ~30 MiB idle; created after LocalStack's community edition went proprietary.",
+  "hn": [
+   47782696
+  ],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "faiscadev/fakecloud",
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-15",
+  "repo_description": "Free, open-source AWS emulator. LocalStack alternative: 107 services, 7,729 operations, true 100% Smithy conformance (260,001/260,001 variants pass). No account, no auth token, no paid tier.",
+  "hn_title": "Show HN: Fakecloud – Free, open-source AWS emulator",
+  "hn_date": "2026-04-16",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "crw",
+  "name": "fastCRW",
+  "repo": "https://github.com/fastcrw/crw",
+  "replaces": "Firecrawl / Crawl4AI",
+  "category": "Web & cloud",
+  "description": "Turn URLs into clean markdown or structured JSON with one engine for search, scrape, map, crawl and extract.",
+  "improvement": "README benchmarks: matched the fastest median latency of Firecrawl and Crawl4AI while idling at ~14 MB RAM.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "fastcrw/crw",
+  "archived": false,
+  "license": "AGPL-3.0",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible API (/scrape, /crawl, /search). 2.3x faster than Tavily, 1.5x faster than Firecrawl in 1K-URL benchmarks. 6 MB RAM, single binary. Self-host or use managed cloud.",
+  "updated_at": "2026-12-17"
+ },
+ {
+  "slug": "meow-rs",
+  "name": "meow-rs",
+  "repo": "https://github.com/meow-rs/meow-rs",
+  "replaces": "mihomo (Clash Meta) proxy kernel",
+  "category": "Networking & security",
+  "description": "High-performance Rust implementation of the mihomo (Clash Meta) proxy kernel with rule-based tunneling, transparent proxy and a web dashboard.",
+  "improvement": "Keeps dialer-proxy chains working when a group member passes URL tests but cannot reach the chained server, and keeps a persistent logbook of engine events.",
+  "hn": [],
+  "sources": [
+   "github-search"
+  ],
+  "full_name": "meow-rs/meow-rs",
+  "archived": false,
+  "license": "MIT",
+  "language": "Rust",
+  "pushed_at": "2026-12-17",
+  "repo_description": "A high-performance Rust implementation of the mihomo (Clash Meta) proxy kernel.",
+  "updated_at": "2026-12-17"
  }
 ]
