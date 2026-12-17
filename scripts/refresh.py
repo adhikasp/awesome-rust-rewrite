@@ -263,7 +263,7 @@ def render(projects: list[dict]) -> str:
       "a verifiable improvement claim or an explicit note that there is none) are in "
       "[`methodology.md`](methodology.md). Eligible projects must be open source and written mainly in Rust. "
       "Agents: start with [`AGENTS.md`](AGENTS.md) and the skill at "
-      "[`skills/rust-rewrites/SKILL.md`](skills/rust-rewrites/SKILL.md).")
+      "[`.agents/skills/rust-rewrites/SKILL.md`](.agents/skills/rust-rewrites/SKILL.md).")
     a("")
     a("## Credits & license")
     a("")

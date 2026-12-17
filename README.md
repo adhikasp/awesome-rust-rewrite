@@ -228,7 +228,7 @@ Every row is a real open-source repository. Claims in the *Improvement* column a
 
 ## Contributing
 
-Add or fix an entry in [`data/projects.json`](data/projects.json), run `uv run scripts/refresh.py --render-only`, and open a PR. Rules (a real repo, what it replaces, a verifiable improvement claim or an explicit note that there is none) are in [`methodology.md`](methodology.md). Eligible projects must be open source and written mainly in Rust. Agents: start with [`AGENTS.md`](AGENTS.md) and the skill at [`skills/rust-rewrites/SKILL.md`](skills/rust-rewrites/SKILL.md).
+Add or fix an entry in [`data/projects.json`](data/projects.json), run `uv run scripts/refresh.py --render-only`, and open a PR. Rules (a real repo, what it replaces, a verifiable improvement claim or an explicit note that there is none) are in [`methodology.md`](methodology.md). Eligible projects must be open source and written mainly in Rust. Agents: start with [`AGENTS.md`](AGENTS.md) and the skill at [`.agents/skills/rust-rewrites/SKILL.md`](.agents/skills/rust-rewrites/SKILL.md).
 
 ## Credits & license
 

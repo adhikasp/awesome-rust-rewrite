@@ -17,14 +17,13 @@ to established tools. `README.md` is the public face; `data/projects.json` is th
 | `scripts/refresh.py` | Refreshes GitHub metadata + HN links from Parquet, writes JSON/CSV/README. |
 | `scripts/discover.py` | Finds new candidates via GitHub search API + HN Parquet; writes `data/candidates.json` for review. |
 | `scripts/check.py` | Validates schema, categories, unique slugs/repos. |
-| `skills/rust-rewrites/SKILL.md` | The agent skill: full refresh + add-entry methodology. Symlinked at `.agents/skills/rust-rewrites/`. |
+| `.agents/skills/rust-rewrites/SKILL.md` | The agent skill: full refresh + add-entry methodology. |
 | `methodology.md` | Inclusion criteria, sources, evidence standard, limits. |
 | `CONTRIBUTING.md` | Short human contribution flow. |
 
 ## Rules for agents
 
-1. **Read the skill first**: [`skills/rust-rewrites/SKILL.md`](skills/rust-rewrites/SKILL.md) (or
-   `.agents/skills/rust-rewrites/SKILL.md`). It has the exact discovery queries, inclusion criteria,
+1. **Read the skill first**: [`.agents/skills/rust-rewrites/SKILL.md`](.agents/skills/rust-rewrites/SKILL.md). It has the exact discovery queries, inclusion criteria,
    verification steps and commands.
 2. **Edit the data, render the README**:
    ```sh

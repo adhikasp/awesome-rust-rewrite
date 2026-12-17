@@ -25,7 +25,7 @@ existing community list [TaKO8Ki/awesome-alternatives-in-rust](https://github.co
    - repo-URL lookup per project to attach the highest-scoring HN story (`type='story'`).
    - Queries use DuckDB; note RE2 has no `\m`/`\M`, quote `by`, strip HTML from comments.
 2. **GitHub search API** (`gh api search/repositories`): queries documented in
-   [`skills/rust-rewrites/SKILL.md`](skills/rust-rewrites/SKILL.md) (`rust rewrite in:description`,
+   [`.agents/skills/rust-rewrites/SKILL.md`](.agents/skills/rust-rewrites/SKILL.md) (`rust rewrite in:description`,
    `rewritten in rust in:description`, `rust port`, `rust replacement`, `"drop-in replacement" rust`,
    `"a rewrite of" rust`, `"rust implementation of"`, `"alternative to" "written in Rust"`,
    `reimplementation rust`, `topic:rust-rewrite`, `topic:rust-alternative`, `"clone of" rust`).
@@ -69,7 +69,7 @@ uv run scripts/check.py
 
 Requires `gh` (authenticated) or `GITHUB_TOKEN`; a local HN Parquet is optional (existing links are kept).
 The full procedure is packaged as an agent skill at
-[`.agents/skills/rust-rewrites/SKILL.md`](.agents/skills/rust-rewrites/SKILL.md) (also in `skills/rust-rewrites/`).
+[`.agents/skills/rust-rewrites/SKILL.md`](.agents/skills/rust-rewrites/SKILL.md).
 
 ## Limits
 
