@@ -5217,7 +5217,7 @@
   "replaces": "MinerU / marker (PDF-to-Markdown pipelines)",
   "category": "CLI & Unix utilities",
   "description": "Converts Chinese university PDFs — lecture slides, textbooks, forms — into Markdown for LLM input, reconstructing reading order and ruled tables; optional OCR for scanned pages.",
-  "improvement": "README benchmarks: text PDFs convert in under 1 s at ~18 MB RSS; optional OCR takes 0.82 s/page at 240 MB peak with 98.3% character recall at the default 1400 px long side; one Rust binary, no Python or network. Author benchmarks, no independent benchmark.",
+  "improvement": "README benchmarks: text PDFs convert in under 1 s at ~18 MB RSS; optional OCR takes 0.82 s/page at 240 MB peak at the default 1400 px long side, keeping 98.3% of the characters its own full-resolution OCR finds (not accuracy against the true text); one Rust binary, no Python or network. Author benchmarks, no independent benchmark.",
   "hn": [],
   "sources": [
    "github-search"
